@@ -28,9 +28,9 @@ function render(){
   const b=$('group-'+id);b.setAttribute('aria-pressed',id===group);b.firstChild.textContent=id?base.filter(x=>x.rule[0]===id).length:base.length
  }
  view=base.filter(x=>!group||group===x.rule[0])
- const n=view.filter(x=>x.project).length
+ const n=view.filter(x=>x.project).length,titles=new Set(view.map(x=>x.key)).size
  $('heading').textContent=group?rules.find(r=>r[0]===group)[1]:'Registros para triagem'
- $('count').textContent=view.length?view.length+' registros · '+new Set(view.map(x=>x.key)).size+' títulos distintos · '+n+' com projeto · '+(view.length-n)+' sem vínculo identificado':'Nenhum resultado. Altere os filtros ou limpe a busca.'
+ $('count').textContent=view.length?view.length+(view.length===1?' registro · ':' registros · ')+titles+(titles===1?' título distinto · ':' títulos distintos · ')+n+' com projeto · '+(view.length-n)+' sem vínculo identificado':'Nenhum resultado. Altere os filtros ou limpe a busca.'
  $('csv').disabled=!view.length
  pg=0;page();buttons()
 }
@@ -42,7 +42,7 @@ function page(){
   box.onchange=()=>{if(box.checked)chosen.add(x.id);else chosen.delete(x.id);if($('only').checked)render();else buttons()}
   label.prepend(box);top.append(el('span',x.year+' · '+x.rule[1]+' · ID '+x.id,'tag'),label)
   a.append(top,el('h3',x.title),el('small',x.program))
-  if(x.same.length>1)a.append(el('mark','Mesmo título em outros IDs · '+x.same.filter(i=>i!==x.id).join(', ')))
+  if(x.same.length>1)a.append(el('mark','Mesmo título em '+x.same.filter(i=>i!==x.id).map(i=>'ID '+i+' ('+all.find(r=>r.id===i).rule[1]+')').join(', ')))
   a.append(el('p',x.rule[3]))
   if(x.project)a.append(link('projetos.html?termo='+x.project.id,'Projeto · '+x.project.nome))
   else a.append(el('small','Sem vínculo identificado nos projetos consultados.'))
