@@ -115,8 +115,9 @@
       "etapa": 12,
       "versao": "1.0.0",
       "entrega": "Lançamento estável",
-      "executada": false,
-      "data": null
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Primeira versão estável. O acervo reúne 1.845 registros e 20 projetos. A comparação institucional, a triagem do NIT e a consulta ao INPI estão disponíveis com exportação em CSV. Dois vínculos com o INPI permanecem em revisão."
     }
   ],
   "coletas": [

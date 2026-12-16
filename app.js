@@ -13,6 +13,8 @@ function route(){
 function versions(d){
  const done=d.plano.filter(x=>x.executada),last=done.at(-1).revisoes?.at(-1)||done.at(-1)
  $('progress').textContent=done.length+' de '+d.plano.length+' etapas executadas · '+(done.length/d.plano.length).toLocaleString('pt-BR',{style:'percent',maximumFractionDigits:1})
+ $('plan').hidden=done.length===d.plano.length
+ $('stable').hidden=!done.some(x=>x.versao==='1.0.0')
  $('meter').max=d.plano.length;$('meter').value=done.length
  for(const x of [...done].reverse()){
   for(const patch of [...(x.revisoes||[])].reverse()){
