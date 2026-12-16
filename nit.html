@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UnciData | Inteligência tecnológica</title><link rel="stylesheet" href="style.css?v=05"><script defer src="nit.js?v=05"></script></head>
+<body><header><nav><a class="logo" href="./#painel"><svg width="28" height="26" viewBox="0 0 28 26" aria-hidden="true"><path stroke="#56d9bc" stroke-width="6" d="M4 25V12M14 25V1M24 25V7"/></svg>Unci<span>Data</span></a><a href="projetos.html">Projetos</a><a aria-current="page" href="nit.html">Painel do NIT</a><a href="./#acervo">Acervo</a><a href="./#metodo">Fontes</a><a href="./#versoes">Versões e desenvolvimento</a></nav></header>
+<main class="nit">
+<div class="kicker">UNCISAL &nbsp; / &nbsp; NÚCLEO DE INOVAÇÃO TECNOLÓGICA</div>
+<h1>Inteligência tecnológica</h1>
+<p>Explore a produção técnica de 2017 a 2024 e selecione registros para revisão pelo NIT.</p>
+<div class="notice">As patentes são declarações na Sucupira. Depósito, titularidade e concessão ainda precisam de conferência no INPI. <a href="#criterios">Ver critérios</a></div>
+<div id="groups" aria-label="Filtrar por categoria"></div>
+<form id="filters"><label>Buscar<input id="q" type="search" placeholder="Título, ID ou projeto"></label><label>Programa<select id="p"><option value="">Todos os programas</option></select></label><label>Ano<select id="a"><option value="">Todos</option></select></label><label>Projeto<select id="v"><option value="">Todos os registros</option><option value="com">Com vínculo</option><option value="sem">Sem vínculo identificado</option></select></label><button type="reset">Limpar filtros</button></form>
+<div class="line"><label><input type="checkbox" id="dup"> Títulos repetidos no recorte</label><label><input type="checkbox" id="only"> Apenas selecionados</label></div>
+<section id="acervo"><h2 id="heading">Registros para triagem</h2><p id="count" role="status">Carregando registros…</p>
+<div class="actions"><button id="csv" disabled>Exportar resultados</button><button id="pick" disabled>Exportar seleção (0)</button><button id="clear" disabled>Limpar seleção</button></div>
+<small>A seleção vale nesta aba até recarregar ou sair. O CSV da seleção inclui os itens marcados em todos os filtros.</small>
+<div id="results"></div><div class="line"><button id="prev" disabled>Anterior</button><span id="page"></span><button id="next" disabled>Próxima</button></div></section>
+<details id="criterios" open><summary>Critérios e limites da triagem</summary><p>O painel seleciona cinco subtipos da produção técnica pelo nome registrado na CAPES. Os números nos botões consideram os demais filtros. Cada ID conta uma vez. Um título repetido é aquele que aparece em mais de um ID no recorte completo, após uniformizar espaços e maiúsculas. Os registros são mantidos para conferência.</p>
+<p>Os vínculos vêm de consultas pelo ID de cada um dos 20 projetos no acervo. A ausência de vínculo pode refletir a cobertura da base. As sugestões de revisão são perguntas para a equipe e não constituem avaliação de novidade ou de proteção jurídica.</p><ul id="rules"></ul><a href="./#metodo">Fontes e metodologia</a></details>
+</main><footer>Desenvolvimento por Aldemar Araujo Castro <span id="version"></span><br><a href="./#versoes">Histórico e plano de execução</a> · <a href="https://github.com/aldemararaujo/uncidata">GitHub</a></footer></body></html>

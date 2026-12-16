@@ -3,7 +3,7 @@
 
 Observatório de Pesquisa, Pós-Graduação e Inovação da UNCISAL. Desenvolvimento por Aldemar Araujo Castro.
 
-A versão 0.4.0 reúne a produção declarada por programas vinculados à instituição 5278 na [API pública da CAPES](https://apigw-proxy.capes.gov.br/observatorio/documentacao). Coleta de quarta-feira, 16/12/2026. Período observado de 2017 a 2024. O conjunto inclui 1.766 produções do Observatório e 79 dissertações do Catálogo, sem sobreposição de ID. Não representa toda a pesquisa institucional. Patentes declaradas exigem verificação no INPI.
+A versão 0.5.0 reúne a produção declarada por programas vinculados à instituição 5278 na [API pública da CAPES](https://apigw-proxy.capes.gov.br/observatorio/documentacao). Coleta de quarta-feira, 16/12/2026. Período observado de 2017 a 2024. O conjunto inclui 1.766 produções do Observatório e 79 dissertações do Catálogo, sem sobreposição de ID. Não representa toda a pesquisa institucional. Patentes declaradas exigem verificação no INPI.
 
 Cada linha em dados.json segue a ordem ano, tipo, subtipo, título, programa, ID. O histórico e o plano estão em versoes.json. A coleta é manual nesta versão. Os filtros são aplicados localmente e aparecem na URL. Evite inserir dados pessoais na busca.
 
@@ -14,3 +14,7 @@ Para executar em ambiente local, use python -m http.server 8000 na raiz e abra h
 [Projetos](https://aldemararaujo.github.io/uncidata/projetos.html) permite filtrar por termo, natureza, linha, programa e ano de coleta. Em projetos.json, anos contém as coletas nas quais o ID foi retornado. O campo registros contém IDs do acervo.
 
 Para cada um dos 20 projetos, foram consultadas as rotas observatorio/producao e catalogo/producao com query=id-projeto-pesquisa:(ID)%3Bid-ies:(5278), page=0 e size=500. Nenhum retorno chegou ao limite. Os 1.026 IDs foram conferidos por instituição, programa, título e ano. Um projeto sem resultados pode ter produções fora do recorte ou sem vínculo informado.
+
+## Versão 0.5.0
+
+O [Painel do NIT](https://aldemararaujo.github.io/uncidata/nit.html) aplica cinco filtros de subtipo à produção técnica da mesma coleta. A seleção para revisão permanece apenas em memória e pode ser exportada como CSV. São 354 IDs, dos quais 274 vinculados a projetos do acervo. Não houve validação de titularidade ou situação no INPI.

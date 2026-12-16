@@ -53,8 +53,9 @@
       "etapa": 7,
       "versao": "0.5.0",
       "entrega": "Inteligência tecnológica do NIT",
-      "executada": false,
-      "data": null
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Painel do NIT com cinco subtipos técnicos, vínculos com projetos, revisão de títulos repetidos e seleção para exportação em CSV. A classificação vem da CAPES. A consulta ao INPI está prevista para a etapa 10."
     },
     {
       "etapa": 8,

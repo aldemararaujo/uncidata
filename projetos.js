@@ -29,7 +29,7 @@ function download(){
 }
 async function init(){
  const read=async name=>{const res=await fetch(name);if(!res.ok)throw Error(name);return res.json()}
- const [projects,historyData]=await Promise.all([read('projetos.json'),read('versoes.json?v=04')])
+ const [projects,historyData]=await Promise.all([read('projetos.json'),read('versoes.json?v=05')])
  all=projects.sort((a,b)=>b.registros.length-a.registros.length||a.nome.localeCompare(b.nome,'pt-BR'))
  const last=historyData.plano.filter(x=>x.executada).at(-1)
  $('version').textContent=' · v'+last.versao+' · Coleta de '+historyData.coleta.toLowerCase()

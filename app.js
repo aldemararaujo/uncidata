@@ -76,7 +76,7 @@ function download(){
 }
 async function start(){
  const read=async p=>{const r=await fetch(p);if(!r.ok)throw Error(p);return r.json()}
- const [data,d,proj]=await Promise.all([read('dados.json'),read('versoes.json?v=04'),read('projetos.json')]);rows=data;projects=proj
+ const [data,d,proj]=await Promise.all([read('dados.json'),read('versoes.json?v=05'),read('projetos.json')]);rows=data;projects=proj
  for(const x of proj)$('pr').add(new Option(x.nome+' ('+x.registros.length+')',x.id))
  $('pr').onchange=render;$('sort').onchange=render
  years=choices(0,'a');programs=choices(4,'p');choices(2,'s')

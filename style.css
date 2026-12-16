@@ -2,3 +2,17 @@
 @media(max-width:860px){.plots{grid-template-columns:1fr}form,#cards{grid-template-columns:1fr 1fr}nav{gap:12px; font-size:13px}.logo{width:100%}form button{grid-column:1/-1}article,#acervo,#metodo{padding:14px}#cards button{padding:10px}#bars button{font-size:11px}#cards{gap:8px}#bars{gap:1px}.line{gap:6px}#page{font-size:13px}}
 .proj{flex:1;max-width:100%}#sort{width:auto}#list details{margin:8px 0 0;padding:6px 0;border:none;color:#09665e;font-size:14px}#list details p{margin:5px 0}#items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}#items article{display:flex;flex-direction:column;overflow-wrap:anywhere;gap:10px}#items h2{font-size:18px;line-height:1.35;margin:0}#items a{color:#00655d;font-weight:700;margin-top:auto}#items small{font-size:13px}#items .tag{font-weight:700;color:#076d68}#res{margin:18px 0}#exportar{background:#096d68;color:white}#linha{display:block;max-width:100%}#pr,#linha{font-size:14px}#metodo{overflow-wrap:anywhere}
 @media(max-width:860px){#items{grid-template-columns:1fr}.proj{flex-basis:100%}#pf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+nav [aria-current]{text-decoration:underline;text-decoration-color:#65e0c1;text-underline-offset:7px}
+.notice{border-left:4px solid #c67d25;background:#fff6e4;color:#674219;padding:12px 16px;border-radius:4px;font-size:15px}
+#groups{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:22px 0}
+#groups button{text-align:left;padding:13px;overflow-wrap:anywhere}
+#groups button[aria-pressed=true]{background:#123e5b;color:white}
+.nit input[type=checkbox]{width:18px;height:18px;min-height:0;vertical-align:middle;margin:0 6px 0 0;accent-color:#096d68}
+.nit label{cursor:pointer}.nit .actions{display:flex;flex-wrap:wrap;gap:8px}
+#results article{border:0;border-top:1px solid #d6e3ea;border-radius:0;padding:18px 0;overflow-wrap:anywhere}
+#results h3{margin:8px 0;font-size:17px;line-height:1.4}
+#results p{margin:6px 0}#results a{color:#00655d}#results .line{gap:6px}
+#results .tag{color:#086a62;font-weight:700}#results mark{background:#fff0c8;color:#674219;padding:2px 6px}
+#results{margin:18px 0}#criterios li{margin-bottom:9px;overflow-wrap:anywhere}
+@media(max-width:900px){#groups{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:530px){#groups{grid-template-columns:repeat(2,minmax(0,1fr))}#groups button{padding:8px 12px}#groups strong{font-size:25px}.nit .line{gap:10px}.nit .actions button{flex:auto}}
