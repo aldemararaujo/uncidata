@@ -122,6 +122,18 @@
   "coletas": [
     {
       "data": "Quarta-feira, 16/12/2026",
+      "hora": "17:42",
+      "execucao": "49900164378",
+      "total": 1845,
+      "projetos": 20,
+      "novos": [],
+      "alterados": 0,
+      "novosProjetos": [],
+      "projetosAlterados": 0,
+      "vinculos": 1026
+    },
+    {
+      "data": "Quarta-feira, 16/12/2026",
       "hora": "17:29",
       "execucao": "49897453626",
       "total": 1845,
