@@ -10,10 +10,13 @@ function route(){
  if(['acervo','metodo'].includes(h))$(h).scrollIntoView();else window.scrollTo(0,0)
 }
 function versions(d){
- const done=d.plano.filter(x=>x.executada),last=done.at(-1)
+ const done=d.plano.filter(x=>x.executada),last=done.at(-1).revisoes?.at(-1)||done.at(-1)
  $('progress').textContent=done.length+' de '+d.plano.length+' etapas executadas · '+(done.length/d.plano.length).toLocaleString('pt-BR',{style:'percent',maximumFractionDigits:1})
  $('meter').max=d.plano.length;$('meter').value=done.length
  for(const x of [...done].reverse()){
+  for(const patch of [...(x.revisoes||[])].reverse()){
+   const item=node('details','');item.append(node('summary',patch.entrega+' · v'+patch.versao),node('small',patch.data),node('p',patch.detalhes));$('history').append(item)
+  }
   const e=node('details','');e.append(node('summary',x.etapa+'. '+x.entrega+' · v'+x.versao),node('small','Executada · '+x.data),node('p',x.detalhes));$('history').append(e)
  }
  for(const x of d.plano.filter(x=>!x.executada))$('plan').append(node('div',x.etapa+'. '+x.entrega+' · v'+x.versao,'item'))

@@ -63,7 +63,15 @@
       "entrega": "Atualização automática",
       "executada": true,
       "data": "Quarta-feira, 16/12/2026",
-      "detalhes": "Coleta semanal pelo GitHub Actions, conferência de IDs por ano e projeto, identificação de novos registros e histórico das atualizações validadas. A última base permanece disponível se a validação falhar."
+      "detalhes": "Coleta semanal pelo GitHub Actions, conferência de IDs por ano e projeto, identificação de novos registros e histórico das atualizações validadas. A última base permanece disponível se a validação falhar.",
+      "revisoes": [
+        {
+          "versao": "0.6.1",
+          "data": "Quarta-feira, 16/12/2026",
+          "entrega": "Como usar e Sobre o Observatório",
+          "detalhes": "Guia com exemplos de consulta e página sobre a criação, a importância e os limites do UnciData. Links disponíveis em todas as páginas."
+        }
+      ]
     },
     {
       "etapa": 9,

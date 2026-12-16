@@ -32,7 +32,7 @@ async function init(){
  const [projects,historyData]=await Promise.all([read('projetos.json'),read('versoes.json')])
  all=projects.sort((a,b)=>b.registros.length-a.registros.length||a.nome.localeCompare(b.nome,'pt-BR'))
  const last=historyData.plano.filter(x=>x.executada).at(-1)
- $('version').textContent=' · v'+last.versao+' · Coleta de '+historyData.coleta.toLowerCase()
+ $('version').textContent=' · v'+(last.revisoes?.at(-1)||last).versao+' · Coleta de '+historyData.coleta.toLowerCase()
  const ps=new URLSearchParams(location.search)
  for(const k of fields){
   if(k!=='termo')for(const v of [...new Set(all.flatMap(r=>r[k]))].sort())$(k).add(new Option(label(String(v)),v))

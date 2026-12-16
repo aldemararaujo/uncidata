@@ -85,7 +85,8 @@ async function init(){
  $('csv').onclick=()=>download(view,'resultados')
  $('pick').onclick=()=>download(all.filter(x=>chosen.has(x.id)),'selecao')
  for(const [id,d] of [['prev',-1],['next',1]])$(id).onclick=()=>{pg+=d;page();$('acervo').scrollIntoView()}
- $('version').textContent=' · v'+v.plano.filter(x=>x.executada).at(-1).versao+' · Coleta de '+v.coleta.toLowerCase()
+ const last=v.plano.filter(x=>x.executada).at(-1)
+ $('version').textContent=' · v'+(last.revisoes?.at(-1)||last).versao+' · Coleta de '+v.coleta.toLowerCase()
  render()
 }
 init().catch(e=>{$('count').textContent='Falha ao carregar o painel. Atualize a página.';console.error(e)})

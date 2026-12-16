@@ -16,3 +16,15 @@ nav [aria-current]{text-decoration:underline;text-decoration-color:#65e0c1;text-
 #results{margin:18px 0}#criterios li{margin-bottom:9px;overflow-wrap:anywhere}
 @media(max-width:900px){#groups{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:530px){#groups{grid-template-columns:repeat(2,minmax(0,1fr))}#groups button{padding:8px 12px}#groups strong{font-size:25px}.nit .line{gap:10px}.nit .actions button{flex:auto}}
+nav .help,.guide .go{display:inline-block;font-weight:700;border-radius:7px;text-decoration:none}
+nav .help{border:1px solid #63dec4;color:#a8ffec;padding:8px 12px;letter-spacing:.04em;font-size:13px}
+nav .help:hover,nav .help[aria-current]{background:#63dec4;color:#102d46}
+.guide{max-width:860px;margin:auto;padding:32px 5% 20px;padding-inline:min(5vw,32px);line-height:1.7}
+.guide .lead{font-size:clamp(17px,2vw,20px);margin:20px 0 28px;color:#32516a}
+.guide section{padding:clamp(16px,3vw,28px);background:white;border:1px solid #dce5ef;border-radius:14px;margin:18px 0}
+.guide h2,.guide h3{line-height:1.3;margin:0 0 12px}
+.guide aside{background:#e9f7f5;border-left:4px solid #0a837e;padding:18px;border-radius:4px}
+.guide p:last-child{margin-bottom:0}.guide a{color:#006a63;font-weight:600}.guide .go{color:white;background:#096d68;padding:12px 20px}.guide ul{padding-left:20px;margin:0}.guide li{margin:12px 0}
+footer a{display:inline-block;padding:7px 0}
+@media(max-width:980px){nav{display:grid;grid-template-columns:1fr auto auto;gap:10px 14px}nav .logo{grid-column:1/3;width:auto}nav .help{grid-column:3;grid-row:1;justify-self:end}nav a{padding:6px 0}nav a[href$="#versoes"]{grid-column:2/4}nav{font-size:14px}}
+@media(max-width:440px){nav{font-size:13px;gap:6px 10px;grid-template-columns:auto auto auto}nav .help{font-size:12px;padding:8px}}
