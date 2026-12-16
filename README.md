@@ -18,3 +18,6 @@ Para cada um dos 20 projetos, foram consultadas as rotas observatorio/producao e
 ## Versão 0.5.0
 
 O [Painel do NIT](https://aldemararaujo.github.io/uncidata/nit.html) aplica cinco filtros de subtipo à produção técnica da mesma coleta. A seleção para revisão permanece apenas em memória e pode ser exportada como CSV. São 354 IDs, dos quais 274 vinculados a projetos do acervo. Não houve validação de titularidade ou situação no INPI.
+
+## Atualização da Sucupira
+O fluxo em .github/workflows/sucupira.yml aceita acionamento manual e roda às segundas-feiras, às 09h17 UTC, 06h17 em Maceió. O script atualizar.py usa Python 3, curl e o fuso America/Maceio. A rotina valida a instituição, IDs, coletas anuais, projetos e vínculos. Dados brutos de autoria não são gravados. A publicação é interrompida caso uma consulta falhe ou haja perda de IDs, anos ou vínculos. Verifique as execuções em GitHub Actions antes de aceitar exclusões reais da fonte. O registro de coletas validadas fica em versoes.json. Não são necessárias chaves da CAPES.

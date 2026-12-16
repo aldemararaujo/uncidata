@@ -21,14 +21,14 @@ def read(path):
     return json.loads(Path(path).read_text())
 
 def page(url):
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            data=subprocess.check_output(['curl','-fsS','--connect-timeout','15','--max-time','90',url])
+            data=subprocess.check_output(['curl','-4','-fsS','--connect-timeout','20','--max-time','90',url])
             result=json.loads(data)['content']
             check(isinstance(result,list),'Formato de resposta inválido')
             return result
         except (KeyError,ValueError,subprocess.CalledProcessError):
-            if attempt==2: raise
+            if attempt==1: raise
             time.sleep(3*(attempt+1))
 
 def fetch(task):

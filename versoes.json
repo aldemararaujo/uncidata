@@ -92,5 +92,20 @@
       "executada": false,
       "data": null
     }
+  ],
+  "coletas": [
+    {
+      "data": "Quarta-feira, 16/12/2026",
+      "hora": "16:41",
+      "execucao": "",
+      "total": 1845,
+      "projetos": 20,
+      "novos": [],
+      "alterados": 0,
+      "novosProjetos": [],
+      "projetosAlterados": 0,
+      "vinculos": 1026,
+      "origem": "Validação independente"
+    }
   ]
 }

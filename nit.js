@@ -57,7 +57,9 @@ function download(rows,name){
  const a=link(URL.createObjectURL(new Blob([file],{type:'text/csv;charset=utf-8'})),'');a.download='UnciData-NIT-'+name+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
 }
 async function init(){
- const [rows,projects,v]=await Promise.all(['dados.json','projetos.json','versoes.json?v=05'].map(async f=>{const r=await fetch(f);if(!r.ok)throw Error(f);return r.json()}))
+ const [rows,projects,v]=await Promise.all(['dados.json','projetos.json','versoes.json'].map(async f=>{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw Error(f);return r.json()}))
+ const years=rows.filter(r=>r[1]==='TÉCNICA').map(r=>r[0])
+ $('periodo').textContent='de '+Math.min(...years)+' a '+Math.max(...years)
  const byId=new Map()
  for(const p of projects)for(const i of p.registros)byId.set(i,p)
  for(const [year,type,sub,title,program,id] of rows){

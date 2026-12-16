@@ -18,7 +18,19 @@ function versions(d){
  }
  for(const x of d.plano.filter(x=>!x.executada))$('plan').append(node('div',x.etapa+'. '+x.entrega+' · v'+x.versao,'item'))
  $('version').textContent=' · v'+last.versao+' · Site atualizado em '+last.data.toLowerCase()
- $('audit').textContent=$('fonte').textContent='Coleta de '+d.coleta.toLowerCase()+' · '+fmt(rows.length)+' registros · 20 projetos · 40 consultas de vínculo ao Observatório e ao Catálogo.'
+ const catalog=rows.filter(r=>r[1]===types[2]).length
+ $('periodo').textContent='de '+years[0]+' a '+years.at(-1)
+ $('totais').textContent='O Observatório retornou '+fmt(rows.length-catalog)+' produções. O Catálogo acrescentou '+fmt(catalog)+' dissertações sem IDs coincidentes.'
+ $('audit').textContent=$('fonte').textContent='Coleta de '+d.coleta.toLowerCase()+' · '+fmt(rows.length)+' registros · '+projects.length+' projetos.'
+ for(const x of d.coletas||[]){
+  const block=node('details','')
+  block.append(node('summary',x.data+' às '+x.hora+' · '+fmt(x.total)+' registros · '+x.projetos+' projetos'))
+  block.append(node('p',x.novos.length+' registros novos e '+x.alterados+' alterados. Projetos novos ou atualizados · '+(x.novosProjetos.length+x.projetosAlterados)+'. Vínculos · '+fmt(x.vinculos)+'.'))
+  for(const id of x.novos){const a=node('a','Registro '+id);a.href='./?q='+id+'#acervo';block.append(a,node('br',''))}
+  for(const id of x.novosProjetos){const a=node('a','Projeto '+id);a.href='projetos.html?termo='+id;block.append(a,node('br',''))}
+  if(x.execucao){const a=node('a','Ver execução no GitHub');a.href='https://github.com/aldemararaujo/uncidata/actions/runs/'+x.execucao;block.append(a)}
+  $('coletas').append(block)
+ }
 }
 function choices(k,id){
  const opts=[...new Set(rows.map(r=>r[k]))].sort((a,b)=>String(a).localeCompare(String(b),'pt-BR'))
@@ -75,8 +87,8 @@ function download(){
  const a=node('a','');a.href=URL.createObjectURL(new Blob([file],{type:'text/csv;charset=utf-8'}));a.download='UnciData.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
 }
 async function start(){
- const read=async p=>{const r=await fetch(p);if(!r.ok)throw Error(p);return r.json()}
- const [data,d,proj]=await Promise.all([read('dados.json'),read('versoes.json?v=05'),read('projetos.json')]);rows=data;projects=proj
+ const read=async p=>{const r=await fetch(p,{cache:"no-cache"});if(!r.ok)throw Error(p);return r.json()}
+ const [data,d,proj]=await Promise.all([read('dados.json'),read('versoes.json'),read('projetos.json')]);rows=data;projects=proj
  for(const x of proj)$('pr').add(new Option(x.nome+' ('+x.registros.length+')',x.id))
  $('pr').onchange=render;$('sort').onchange=render
  years=choices(0,'a');programs=choices(4,'p');choices(2,'s')
