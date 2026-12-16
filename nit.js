@@ -1,5 +1,5 @@
 const rules=[
- ['patentes','Patentes','PATENTE','Há número de processo no INPI e documentação de titularidade?'],
+ ['patentes','Patentes','PATENTE','Confira a modalidade, as partes informadas e os despachos do INPI.'],
  ['produtos','Produtos','DESENVOLVIMENTO DE PRODUTO','Qual problema o produto resolve e em que estágio está a validação?'],
  ['aplicativos','Aplicativos','DESENVOLVIMENTO DE APLICATIVO','Qual versão está disponível e quem desenvolveu o código?'],
  ['materiais','Materiais didáticos','DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL','Qual é o público, a autoria e a licença de uso do material?'],
@@ -11,6 +11,7 @@ function link(url,text){const n=el('a',text);n.href=url;return n}
 const norm=v=>String(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
 const value=k=>$(k).value
 const chosen=new Set(),names=new Map(),fields=['q','p','a','v']
+const matchINPI=new Map()
 let all=[],view=[],group='',pg=0
 function buttons(){
  $('pick').textContent='Exportar seleção ('+chosen.size+')'
@@ -44,6 +45,11 @@ function page(){
   a.append(top,el('h3',x.title),el('small',x.program))
   if(x.same.length>1)a.append(el('mark','Mesmo título em '+x.same.filter(i=>i!==x.id).map(i=>'ID '+i+' ('+all.find(r=>r.id===i).rule[1]+')').join(', ')))
   a.append(el('p',x.rule[3]))
+  if(x.rule[0]==='patentes'){
+   const ip=matchINPI.get(x.id)
+   const text=ip?(ip.revisar.includes(x.id)?'Candidato em revisão · ':'Conferir no INPI · ')+ip.numero:'Correspondência pendente'
+   const ref=el('p','');ref.append(link('inpi.html?q='+x.id,text));a.append(ref)
+  }
   if(x.project)a.append(link('projetos.html?termo='+x.project.id,'Projeto · '+x.project.nome))
   else a.append(el('small','Sem vínculo identificado nos projetos consultados.'))
   const p=el('p','');p.append(link('./?q='+x.id+'#acervo','Abrir no acervo'));a.append(p);$('results').append(a)
@@ -53,11 +59,12 @@ function page(){
 }
 function download(rows,name){
  const esc=v=>'"'+String(v).replace(/^(\s*[=+@-])/,"'$1").replaceAll('"','""')+'"'
- const file='\uFEFFID;Ano;Subtipo CAPES;Título;Programa;ID projeto;Projeto;Outros IDs com mesmo título;Questão para revisão;Verificação INPI\r\n'+rows.map(x=>[x.id,x.year,x.rule[2],x.title,x.program,x.project?.id||'',x.project?.nome||'',x.same.filter(i=>i!==x.id).join(', '),x.rule[3],'Não realizada'].map(esc).join(';')).join('\r\n')
+ const file='\uFEFFID;Ano;Subtipo CAPES;Título;Programa;ID projeto;Projeto;Outros IDs com mesmo título;Questão para revisão;Verificação INPI\r\n'+rows.map(x=>[x.id,x.year,x.rule[2],x.title,x.program,x.project?.id||'',x.project?.nome||'',x.same.filter(i=>i!==x.id).join(', '),x.rule[3],matchINPI.has(x.id)?matchINPI.get(x.id).numero+(matchINPI.get(x.id).revisar.includes(x.id)?' (em revisão)':''):'Sem cruzamento'].map(esc).join(';')).join('\r\n')
  const a=link(URL.createObjectURL(new Blob([file],{type:'text/csv;charset=utf-8'})),'');a.download='UnciData-NIT-'+name+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
 }
 async function init(){
- const [rows,projects,v]=await Promise.all(['dados.json','projetos.json','versoes.json'].map(async f=>{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw Error(f);return r.json()}))
+ const [rows,projects,v,ip]=await Promise.all(['dados.json','projetos.json','versoes.json','inpi.json'].map(async f=>{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw Error(f);return r.json()}))
+ for(const item of ip.processos)for(const id of item.ids)matchINPI.set(id,item)
  const years=rows.filter(r=>r[1]==='TÉCNICA').map(r=>r[0])
  $('periodo').textContent='de '+Math.min(...years)+' a '+Math.max(...years)
  const byId=new Map()

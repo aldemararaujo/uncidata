@@ -79,3 +79,23 @@ header :focus-visible,footer :focus-visible{outline-color:#70f1d6}
 #directory p{margin:5px 0}
 .compare #context{margin:14px 0 8px}
 @media(max-width:650px){.compare table{font-size:clamp(10px,3vw,14px)}.compare th,.compare td{padding:10px 2px}.compare #chart button{grid-template-columns:68px 1fr 64px;font-size:14px;gap:6px}.compare .line button{width:100%}}
+.ip #stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+.ip #stats div{padding:14px;background:#123e5b;color:white;border-radius:12px;font-size:14px}
+.ip #stats strong{color:#81e6d0}
+.ip #filters{grid-template-columns:1.3fr 1.1fr 1fr 1fr auto}
+.ip #processes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0;align-items:start}
+.ip article{overflow-wrap:anywhere}
+.ip article h2{font-size:20px;margin:6px 0}
+.ip h3{font-size:16px;line-height:1.5;margin:14px 0}
+.ip article p{margin:10px 0}
+.ip article a{color:#065f59}
+.ip .event{border-left:4px solid #0c8578;background:#eef9f7;padding:11px}
+.ip summary{padding:11px 0;min-height:44px}
+.ip details{padding:0 12px}
+.ip article li{padding:8px 0}
+.ip article ul{padding-left:16px}
+.ip .line p{margin:0}
+.ip #update{margin-top:12px}
+.ip .flag{background:#fff1d9;color:#623912;padding:6px}
+@media(max-width:960px){.ip #filters,.ip #stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ip form button{grid-column:1/-1}}
+@media(max-width:740px){.ip #processes{grid-template-columns:1fr}.ip #filters{grid-template-columns:1fr}.ip #stats div{padding:10px}}

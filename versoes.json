@@ -99,8 +99,9 @@
       "etapa": 10,
       "versao": "0.8.0",
       "entrega": "Integração com o INPI",
-      "executada": false,
-      "data": null
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Integração com dados abertos do INPI. Consulta por processo, modalidade e instituição, histórico de despachos, vínculos em revisão e exportação em CSV. A identificação inicial relacionou 16 registros da Sucupira a 14 processos candidatos."
     },
     {
       "etapa": 11,
