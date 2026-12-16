@@ -28,7 +28,7 @@ function versions(d){
   block.append(node('p',x.novos.length+' registros novos e '+x.alterados+' alterados. Projetos novos ou atualizados · '+(x.novosProjetos.length+x.projetosAlterados)+'. Vínculos · '+fmt(x.vinculos)+'.'))
   for(const id of x.novos){const a=node('a','Registro '+id);a.href='./?q='+id+'#acervo';block.append(a,node('br',''))}
   for(const id of x.novosProjetos){const a=node('a','Projeto '+id);a.href='projetos.html?termo='+id;block.append(a,node('br',''))}
-  if(x.execucao){const a=node('a','Ver execução no GitHub');a.href='https://github.com/aldemararaujo/uncidata/actions/runs/'+x.execucao;block.append(a)}
+  if(x.origem)block.append(node('small',x.origem));if(x.execucao){const a=node('a','Ver execução no GitHub');a.href='https://github.com/aldemararaujo/uncidata/actions/runs/'+x.execucao;block.append(a)}
   $('coletas').append(block)
  }
 }

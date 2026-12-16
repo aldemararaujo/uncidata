@@ -61,8 +61,9 @@
       "etapa": 8,
       "versao": "0.6.0",
       "entrega": "Atualização automática",
-      "executada": false,
-      "data": null
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Coleta semanal pelo GitHub Actions, conferência de IDs por ano e projeto, identificação de novos registros e histórico das atualizações validadas. A última base permanece disponível se a validação falhar."
     },
     {
       "etapa": 9,
