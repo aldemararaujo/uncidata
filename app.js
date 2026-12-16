@@ -2,8 +2,8 @@ const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('pt-BR')
 function node(tag,text,cl){const e=document.createElement(tag);e.textContent=text;if(cl)e.className=cl;return e}
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
 const pretty=s=>s.toLowerCase().replace(/(^| )\p{L}/gu,x=>x.toUpperCase()).replace(/ (Em|Da|E|De) /g,x=>x.toLowerCase())
-const fields=['q','p','a','s','tipo'],types=['TÉCNICA','BIBLIOGRÁFICA','TRABALHO DE CONCLUSÃO']
-let rows,filtered,pg=0,type='',years,programs
+const fields=['q','p','a','s','pr','tipo'],types=['TÉCNICA','BIBLIOGRÁFICA','TRABALHO DE CONCLUSÃO']
+let projects,rows,filtered,pg=0,type='',years,programs
 function route(){
  const h=location.hash.slice(1),v=h==='versoes'
  $('versoes').hidden=!v;$('painel').hidden=v
@@ -17,8 +17,8 @@ function versions(d){
   const e=node('details','');e.append(node('summary',x.etapa+'. '+x.entrega+' · v'+x.versao),node('small','Executada · '+x.data),node('p',x.detalhes));$('history').append(e)
  }
  for(const x of d.plano.filter(x=>!x.executada))$('plan').append(node('div',x.etapa+'. '+x.entrega+' · v'+x.versao,'item'))
- $('version').textContent=' · v'+last.versao+' · Atualização do site e dos dados em '+last.data.toLowerCase()
- $('audit').textContent=$('fonte').textContent='Coleta de '+d.coleta.toLowerCase()+' · '+fmt(rows.length)+' registros · 41 respostas da API verificadas.'
+ $('version').textContent=' · v'+last.versao+' · Site atualizado em '+last.data.toLowerCase()
+ $('audit').textContent=$('fonte').textContent='Coleta de '+d.coleta.toLowerCase()+' · '+fmt(rows.length)+' registros · 20 projetos · 40 consultas de vínculo ao Observatório e ao Catálogo.'
 }
 function choices(k,id){
  const opts=[...new Set(rows.map(r=>r[k]))].sort((a,b)=>String(a).localeCompare(String(b),'pt-BR'))
@@ -42,7 +42,10 @@ function render(){
  const q=norm($('q').value.trim()),params=new URLSearchParams()
  for(const k of fields){const v=k==='tipo'?type:$(k).value;if(v)params.set(k,v)}
  history.replaceState(null,'',location.pathname+(params.size?'?'+params:'')+location.hash)
- filtered=rows.filter(r=>(!type||r[1]===type)&&(!$('p').value||r[4]===$('p').value)&&(!$('a').value||r[0]==$('a').value)&&(!$('s').value||r[2]===$('s').value)&&(!q||norm(r[3]+' '+r[5]).includes(q)))
+ const project=projects.find(x=>x.id==$('pr').value)
+ filtered=rows.filter(r=>(!project||project.registros.includes(r[5]))&&(!type||r[1]===type)&&(!$('p').value||r[4]===$('p').value)&&(!$('a').value||r[0]==$('a').value)&&(!$('s').value||r[2]===$('s').value)&&(!q||norm(r[3]+' '+r[5]).includes(q)))
+ if($('sort').value==='asc')filtered.sort((a,b)=>a[0]-b[0])
+ if($('sort').value==='title')filtered.sort((a,b)=>a[3].localeCompare(b[3],'pt-BR'))
  $('cards').replaceChildren()
  ;['Todos os registros','Técnicas','Bibliográficas','Dissertações'].forEach((label,j)=>{
  const t=types[j-1]||'',b=btn(label,type===t,()=>{type=type===t?'':t;render()})
@@ -56,7 +59,13 @@ function render(){
 function page(){
  $('list').replaceChildren()
  for(const r of filtered.slice(10*pg,10*pg+10)){
- const e=node('div',r[3]);e.append(node('small',[r[0],pretty(r[2]),pretty(r[4]),'ID '+r[5]].join(' · ')));$('list').append(e)
+ const e=node('div',r[3]);e.append(node('small',[r[0],pretty(r[2]),pretty(r[4]),'ID '+r[5]].join(' · ')))
+  const box=node('details',''),h=node('summary','Ver detalhes e vínculos')
+  box.append(h,node('p',pretty(r[1])+' · '+(r[1]===types[2]?'Catálogo de Teses e Dissertações':'Observatório da CAPES')))
+  const links=projects.filter(x=>x.registros.includes(r[5]))
+  if(!links.length)box.append(node('small','Sem vínculo identificado nos projetos consultados.'))
+  for(const x of links){const link=node('a',x.nome);link.href='projetos.html?termo='+x.id;box.append(link)}
+  e.append(box);$('list').append(e)
  }
  $('prev').disabled=!pg;$('next').disabled=10*(pg+1)>=filtered.length;$('page').textContent=filtered.length?(pg+1)+' / '+Math.ceil(filtered.length/10):'0 / 0'
 }
@@ -67,13 +76,15 @@ function download(){
 }
 async function start(){
  const read=async p=>{const r=await fetch(p);if(!r.ok)throw Error(p);return r.json()}
- const [data,d]=await Promise.all([read('dados.json'),read('versoes.json')]);rows=data
+ const [data,d,proj]=await Promise.all([read('dados.json'),read('versoes.json?v=04'),read('projetos.json')]);rows=data;projects=proj
+ for(const x of proj)$('pr').add(new Option(x.nome+' ('+x.registros.length+')',x.id))
+ $('pr').onchange=render;$('sort').onchange=render
  years=choices(0,'a');programs=choices(4,'p');choices(2,'s')
  const ps=new URLSearchParams(location.search)
- for(const k of fields.slice(0,4)){$(k).value=ps.get(k)||'';if(!$(k).value)$(k).value=''}
+ for(const k of fields.slice(0,5)){$(k).value=ps.get(k)||'';if(!$(k).value)$(k).value=''}
  if(types.includes(ps.get('tipo')))type=ps.get('tipo')
  $('f').onsubmit=e=>e.preventDefault();$('f').oninput=()=>render()
- $('f').onreset=e=>{e.preventDefault();for(const k of fields.slice(0,4))$(k).value='';type='';render()}
+ $('f').onreset=e=>{e.preventDefault();for(const k of fields.slice(0,5))$(k).value='';type='';$('sort').value='desc';render()}
  $('csv').onclick=download
  for(const [id,delta] of [['prev',-1],['next',1]])$(id).onclick=()=>{pg+=delta;page();$('acervo').scrollIntoView()}
  versions(d);render();window.onhashchange=route;route()

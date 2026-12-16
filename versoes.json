@@ -45,8 +45,9 @@
       "etapa": 6,
       "versao": "0.4.0",
       "entrega": "Exploração de produções e projetos",
-      "executada": false,
-      "data": null
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Consulta de projetos por programa, linha, ano e natureza. Vínculos com produções, ordenação do acervo e exportação de projetos em CSV."
     },
     {
       "etapa": 7,
