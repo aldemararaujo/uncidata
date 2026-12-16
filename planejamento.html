@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UnciData | Planejamento de atualizações</title><link rel="stylesheet" href="style.css?v=100"><script defer src="guia.js?v=100"></script></head>
+<body><a class="skip" href="#conteudo">Pular para o conteúdo</a><header><nav aria-label="Principal"><a class="logo" href="./#painel"><svg width="28" height="26" viewBox="0 0 28 26" aria-hidden="true"><path stroke="#56d9bc" stroke-width="6" d="M4 25V12M14 25V1M24 25V7"/></svg>Unci<span>Data</span></a><a href="projetos.html">Projetos</a><a href="nit.html">Painel do NIT</a><a href="comparar.html">Comparar</a><a href="./#acervo">Acervo</a><a href="./#metodo">Fontes</a><a href="./#versoes">Versões e desenvolvimento</a><a class="help" href="como-usar.html">COMO USAR</a></nav></header>
+<main id="conteudo" tabindex="-1" class="guide">
+<div class="kicker">UNCIDATA · PROPOSTA EM ANÁLISE</div>
+<h1>Planejamento de atualizações</h1>
+<p class="lead">O primeiro ciclo terminou com as 12 etapas concluídas. As etapas 13 a 30 são propostas para avaliação.</p>
+<div class="example"><strong>Desenvolvimento em pausa</strong><p>A decisão sobre a retomada será tomada após a revisão dos dados e das funcionalidades da versão 1.0.1. Nenhuma etapa deste plano foi iniciada. As coletas automáticas já existentes continuam programadas.</p></div>
+<p>Proposta registrada na quarta-feira, 16/12/2026. A numeração das versões é provisória e não há datas de entrega definidas.</p>
+<section><h2>O que motivou a revisão</h2>
+<p>Na base analisada, 819 das 1.845 produções não tinham projeto identificado e 7 dos 20 projetos não tinham produções vinculadas. Essas lacunas podem refletir os limites das fontes ou da vinculação.</p>
+<p>A revisão de duas sondas com o mesmo título e a mesma data de depósito mostrou a importância de conferir a documentação de cada processo. Na versão 1.0.1, o vínculo do DigiFace permanece em análise.</p>
+<p>O cadastro de programas e os indicadores históricos têm ritmos de atualização diferentes. A comparação de volumes usa o ano-base de 2024 e inclui estimativas para a UFAL.</p></section>
+<section><h2>Fase 1. Confiabilidade e transparência</h2>
+<h3>13. Qualidade e cobertura dos dados · 1.1.0</h3>
+<p>Mostrar campos incompletos, possíveis duplicidades, divergências, produções sem projeto e projetos sem produção vinculada. Permitir análise por programa e ano, consulta ao histórico e exportação de pendências.</p>
+<h3>14. Monitoramento das fontes · 1.2.0</h3>
+<p>Informar, por fonte, a última tentativa, a última atualização bem-sucedida, o total de registros, inclusões, alterações, remoções, falhas e a próxima coleta prevista. Sinalizar quando o painel mantiver dados anteriores.</p>
+<h3>15. Auditoria dos vínculos com o INPI · 1.3.0</h3>
+<p>Revisar os 16 registros iniciais da Sucupira e documentar fonte, justificativa, data e histórico de cada decisão. A classificação proposta distingue cinco situações.</p>
+<ul><li><strong>Confirmado.</strong> Número completo e documentação compatível.</li><li><strong>Alta confiança.</strong> Múltiplas evidências convergentes.</li><li><strong>Provável.</strong> Evidência parcial, sem confirmação documental.</li><li><strong>Pendente.</strong> Informação insuficiente para decidir.</li><li><strong>Descartado.</strong> Incompatibilidade demonstrada.</li></ul>
+<h3>16. Inventário independente do INPI · 1.4.0</h3>
+<p>Pesquisar a UNCISAL pelo CNPJ validado e pelas variações do nome institucional. Comparar os resultados com a Sucupira e identificar ativos ausentes. Incluir patentes de invenção, modelos de utilidade, desenhos industriais, programas de computador, marcas e contratos de tecnologia, conforme a disponibilidade pública.</p></section>
+<section><h2>Fase 2. Inteligência científica e tecnológica</h2>
+<p>Antes de integrar novas fontes, avaliar cobertura, precisão, condições de uso e disponibilidade das APIs.</p>
+<ol start="17">
+<li><strong>OpenAlex e Crossref · 1.5.0.</strong> Localizar publicações por afiliação e DOI, conferindo duplicidades.</li>
+<li><strong>Pesquisadores e ORCID · 1.6.0.</strong> Distinguir homônimos e relacionar pesquisadores, produções e projetos com base em fontes públicas.</li>
+<li><strong>Redes de colaboração · 1.7.0.</strong> Identificar coautorias e parcerias entre instituições.</li>
+<li><strong>Impacto científico · 1.8.0.</strong> Acompanhar citações, evolução temporal, acesso aberto, periódicos e áreas de conhecimento.</li>
+<li><strong>Inteligência tecnológica do NIT · 1.9.0.</strong> Mapear competências, tecnologias para avaliação, parcerias e oportunidades de transferência. Acompanhar pedidos e concessões.</li>
+<li><strong>Segunda versão estável · 2.0.0.</strong> Consolidar as entregas aprovadas e registrar a versão para reprodução dos resultados.</li>
+</ol></section>
+<section><h2>Fase 3. Expansão institucional</h2><p>Propostas preliminares para depois da versão 2.0.0.</p>
+<ol start="23"><li>Grupos de pesquisa do CNPq.</li><li>Iniciação científica e tecnológica.</li><li>Projetos financiados e agências de fomento.</li><li>Produção dos hospitais universitários.</li><li>Extensão universitária.</li><li>Comparação com universidades estaduais brasileiras.</li><li>Relatórios institucionais automatizados.</li><li>Painel executivo para gestores.</li></ol></section>
+<section><h2>Manutenção e navegação</h2>
+<p>Uniformizar os anos aceitos pela coleta e pela validação, preparar o acervo para teses de doutorado, permitir períodos comparativos variáveis e automatizar testes de acessibilidade. Acompanhar a estabilidade das coletas ao longo de várias semanas.</p>
+<p>Manter GitHub Pages, GitHub Actions, Python, SQLite e arquivos públicos em JSON e CSV. Avaliar Cloudflare Workers, D1 e Access se surgir a necessidade de uma área administrativa com acesso restrito.</p>
+<p>Organizar o menu futuro em Visão geral, Pesquisa, Pós-graduação, Inovação, Comparar, Qualidade e Como usar. Preservar no rodapé o acesso ao histórico, planejamento, metodologia, fontes, créditos e finalidade do Observatório.</p></section>
+<a class="go" href="./#versoes">Voltar ao histórico de versões</a></main><footer>Desenvolvimento por Aldemar Araujo Castro <span id="version"></span><br><a href="sobre.html">Sobre o Observatório</a><span class="separator"> · </span><a href="./#versoes">Histórico e plano de execução</a><span class="separator"> · </span><a href="https://github.com/aldemararaujo/uncidata">GitHub</a></footer></body></html>
