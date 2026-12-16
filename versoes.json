@@ -107,8 +107,9 @@
       "etapa": 11,
       "versao": "0.9.0",
       "entrega": "Validação e acessibilidade",
-      "executada": false,
-      "data": null
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Validação automática das bases antes da publicação. Atalho para o conteúdo, foco nos filtros e na paginação, avisos de resultados e testes de acessibilidade em oito telas."
     },
     {
       "etapa": 12,

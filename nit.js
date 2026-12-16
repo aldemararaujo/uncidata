@@ -91,7 +91,7 @@ async function init(){
  $('clear').onclick=()=>{chosen.clear();$('only').checked=false;render()}
  $('csv').onclick=()=>download(view,'resultados')
  $('pick').onclick=()=>download(all.filter(x=>chosen.has(x.id)),'selecao')
- for(const [id,d] of [['prev',-1],['next',1]])$(id).onclick=()=>{pg+=d;page();$('acervo').scrollIntoView()}
+ for(const [id,d] of [['prev',-1],['next',1]])$(id).onclick=()=>{pg+=d;page();$('acervo').focus({preventScroll:true});$('acervo').scrollIntoView()}
  const last=v.plano.filter(x=>x.executada).at(-1)
  $('version').textContent=' · v'+(last.revisoes?.at(-1)||last).versao+' · Coleta de '+v.coleta.toLowerCase()
  render()

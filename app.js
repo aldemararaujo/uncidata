@@ -7,6 +7,7 @@ let projects,rows,filtered,pg=0,type='',years,programs
 function route(){
  const h=location.hash.slice(1),v=h==='versoes'
  $('versoes').hidden=!v;$('painel').hidden=v
+ if(['painel','versoes','acervo','metodo'].includes(h))$(h).focus({preventScroll:true})
  if(['acervo','metodo'].includes(h))$(h).scrollIntoView();else window.scrollTo(0,0)
 }
 function versions(d){
@@ -53,6 +54,8 @@ function chart(id,options,key,target){
  })
 }
 function render(){
+ const active=document.activeElement,group=active.parentElement
+ const pos=group&&['cards','bars','progs'].includes(group.id)?Array.from(group.children).indexOf(active):-1
  pg=0
  const q=norm($('q').value.trim()),params=new URLSearchParams()
  for(const k of fields){const v=k==='tipo'?type:$(k).value;if(v)params.set(k,v)}
@@ -67,6 +70,8 @@ function render(){
  b.prepend(node('strong',fmt(t?filtered.filter(r=>r[1]===t).length:filtered.length)));$('cards').append(b)
  })
  chart('bars',years,0,'a');chart('progs',programs,4,'p');$('csv').disabled=!filtered.length
+ if(pos>=0)group.children[pos].focus({preventScroll:true})
+ $('totalAviso').textContent=filtered.length?fmt(filtered.length)+' registros encontrados':''
  $('n').textContent='· '+fmt(filtered.length)
  $('status').textContent=filtered.length?'':'Nenhum registro encontrado. Limpe os filtros ou altere a busca.'
  page()
@@ -101,7 +106,7 @@ async function start(){
  $('f').onsubmit=e=>e.preventDefault();$('f').oninput=()=>render()
  $('f').onreset=e=>{e.preventDefault();for(const k of fields.slice(0,5))$(k).value='';type='';$('sort').value='desc';render()}
  $('csv').onclick=download
- for(const [id,delta] of [['prev',-1],['next',1]])$(id).onclick=()=>{pg+=delta;page();$('acervo').scrollIntoView()}
+ for(const [id,delta] of [['prev',-1],['next',1]])$(id).onclick=()=>{pg+=delta;page();$('acervo').focus({preventScroll:true});$('acervo').scrollIntoView()}
  versions(d);render();window.onhashchange=route;route()
 }
 start().catch(e=>{$('status').textContent='Falha ao carregar o acervo. Atualize a página.';console.error(e)})

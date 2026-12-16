@@ -27,6 +27,8 @@ jobs:
       - name: Conferir os despachos do INPI
         continue-on-error: true
         run: python3 -B atualizar_inpi.py
+      - name: Validar integridade das bases antes de publicar
+        run: python3 validar.py
       - name: Registrar coleta validada
         run: |
           git config user.name 'github-actions[bot]'
