@@ -47,7 +47,7 @@ function chart(id,options,key,target){
  options.forEach((v,j)=>{
  const active=$(target).value===String(v),n=values[j],b=btn('',active,()=>{$(target).value=active?'':v;render()}),i=node('i','')
  b.setAttribute('aria-label',v+', '+n+' registros');b.title=v+' · '+n
- if(key===0){i.style.height=(154*n/max)+'px';b.append(node('b',n),i,node('span',v))}
+ if(key===0){i.style.setProperty("--share",100*n/max+"%");i.style.height=(154*n/max)+'px';b.append(node('b',n),i,node('span',v))}
  else{i.style.width=100*n/max+'%';b.append(node('b',fmt(n)),pretty(v),i)}
  $(id).append(b)
  })

@@ -70,6 +70,12 @@
           "data": "Quarta-feira, 16/12/2026",
           "entrega": "Como usar e Sobre o Observatório",
           "detalhes": "Guia com exemplos de consulta e página sobre a criação, a importância e os limites do UnciData. Links disponíveis em todas as páginas."
+        },
+        {
+          "versao": "0.6.2",
+          "data": "Quarta-feira, 16/12/2026",
+          "entrega": "Usabilidade em celulares e monitores",
+          "detalhes": "Controles maiores, foco visível por teclado, filtros reorganizados, barras horizontais em telas pequenas e três colunas de projetos em monitores largos."
         }
       ]
     },
