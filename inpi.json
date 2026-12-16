@@ -1,0 +1,648 @@
+{
+  "consulta": "2026-12-16",
+  "processos": [
+    {
+      "numero": "BR 30 2023 002367-4",
+      "ids": [
+        38456754
+      ],
+      "titulo": "",
+      "deposito": "2023-05-12",
+      "partes": "UNCISAL e FEJAL",
+      "criterio": "Arquivo de títulos sem descrição. O documento do CESMAC informa título e número. Seis nomes coincidem entre as duas bases.",
+      "revisar": [],
+      "eventos": [
+        [
+          2790,
+          "2024-06-25",
+          "139"
+        ],
+        [
+          2736,
+          "2023-06-13",
+          "34"
+        ],
+        [
+          2733,
+          "2023-05-23",
+          "31"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 20 2022 003084-2",
+      "ids": [
+        37022818
+      ],
+      "titulo": "ADAPTADOR EM CÁPSULA PARA ISOLAMENTO ELETROMAGNÉTICO DE FONES DURANTE A AVALIAÇÃO AUDITIVA DE USUÁRIOS DE APARELHOS DE AMPLIFICAÇÃO SONORA INDIVIDUAIS",
+      "deposito": "2022-02-18",
+      "partes": "UNCISAL e UFAL",
+      "criterio": "Título coincidente e dois nomes em comum.",
+      "revisar": [],
+      "eventos": [
+        [
+          2908,
+          "2026-09-29",
+          "15.11"
+        ],
+        [
+          2747,
+          "2023-08-29",
+          "3.1"
+        ],
+        [
+          2672,
+          "2022-03-22",
+          "2.1"
+        ],
+        [
+          2669,
+          "2022-03-03",
+          "2.10"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 30 2021 005449-3",
+      "ids": [
+        35472978,
+        35472979
+      ],
+      "titulo": "CONFIGURAÇÃO APLICADA A/EM SONDA",
+      "deposito": "2021-11-04",
+      "partes": "UFAL e UNCISAL",
+      "criterio": "As duas grafias da Sucupira têm três nomes em comum com o desenho. A associação do título abreviado permanece em revisão.",
+      "revisar": [
+        35472978
+      ],
+      "eventos": [
+        [
+          2669,
+          "2022-03-03",
+          "39"
+        ],
+        [
+          2666,
+          "2022-02-08",
+          "34.2"
+        ],
+        [
+          2656,
+          "2021-11-30",
+          "34"
+        ],
+        [
+          2654,
+          "2021-11-16",
+          "31"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 10 2021 005162-0",
+      "ids": [
+        35473028
+      ],
+      "titulo": "EQUIPAMENTO PARA AVALIAR A LOCALIZAÇÃO SONORA E COMPOR O EXAME DE PROCESSAMENTO AUDITIVO CENTRAL",
+      "deposito": "2021-03-18",
+      "partes": "UFAL",
+      "criterio": "Título coincidente e sete nomes em comum.",
+      "revisar": [],
+      "eventos": [
+        [
+          2698,
+          "2022-09-20",
+          "3.1"
+        ],
+        [
+          2632,
+          "2021-06-15",
+          "2.1"
+        ],
+        [
+          2630,
+          "2021-06-01",
+          "2.5"
+        ],
+        [
+          2621,
+          "2021-03-30",
+          "2.10"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 20 2021 022108-4",
+      "ids": [
+        35473075
+      ],
+      "titulo": "MECANISMO PARA ESTABILIZAÇÃO DE ELETRODO TIPO SONDA ENDOANAL PARA REGISTRO DE POTENCIAIS ELÉTRICOS MUSCULARES E ESTIMULAÇÃO",
+      "deposito": "2021-11-04",
+      "partes": "UFAL e UNCISAL",
+      "criterio": "Quatro nomes coincidem. A grafia de “elétricos” varia. A RPI 2918 indica UFAL e UNCISAL no campo 73.",
+      "revisar": [],
+      "eventos": [
+        [
+          2918,
+          "2026-12-08",
+          "16.1"
+        ],
+        [
+          2916,
+          "2026-11-24",
+          "9.1"
+        ],
+        [
+          2736,
+          "2023-06-13",
+          "25.4"
+        ],
+        [
+          2733,
+          "2023-05-23",
+          "3.1"
+        ],
+        [
+          2664,
+          "2022-01-25",
+          "2.1"
+        ],
+        [
+          2661,
+          "2022-01-04",
+          "2.5"
+        ],
+        [
+          2658,
+          "2021-12-14",
+          "2.5"
+        ],
+        [
+          2654,
+          "2021-11-16",
+          "2.10"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 20 2021 021702-8",
+      "ids": [
+        35473174
+      ],
+      "titulo": "SISTEMA REGULÁVEL PARA ELETRODO TIPO SONDA ENDOVAGINAL PARA CAPTAÇÃO E ESTIMULAÇÃO DE POTENCIAIS MUSCULARES",
+      "deposito": "2021-10-28",
+      "partes": "UFAL e UNCISAL",
+      "criterio": "Título coincidente e quatro nomes em comum.",
+      "revisar": [],
+      "eventos": [
+        [
+          2914,
+          "2026-11-10",
+          "6.1"
+        ],
+        [
+          2840,
+          "2025-06-10",
+          "8.7"
+        ],
+        [
+          2832,
+          "2025-04-15",
+          "8.6"
+        ],
+        [
+          2736,
+          "2023-06-13",
+          "25.4"
+        ],
+        [
+          2731,
+          "2023-05-09",
+          "3.1"
+        ],
+        [
+          2658,
+          "2021-12-14",
+          "2.1"
+        ],
+        [
+          2653,
+          "2021-11-09",
+          "2.10"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 51 2020 001677-4",
+      "ids": [
+        32151077
+      ],
+      "titulo": "Relaxing",
+      "deposito": "2020-08-19",
+      "partes": "IFAL e UNCISAL",
+      "criterio": "Três nomes coincidem. A Sucupira acrescenta “Aplicativo” ao título.",
+      "revisar": [],
+      "eventos": [
+        [
+          2590,
+          "2020-08-25",
+          "730"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 51 2019 002997-6",
+      "ids": [
+        30944136
+      ],
+      "titulo": "VCMulher",
+      "deposito": "2019-12-23",
+      "partes": "UFPB",
+      "criterio": "Título e um nome coincidem. A base de software identifica a UFPB como titular.",
+      "revisar": [],
+      "eventos": [
+        [
+          2556,
+          "2019-12-31",
+          "730"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 10 2018 016779-0",
+      "ids": [
+        30949366,
+        30949365
+      ],
+      "titulo": "SISTEMA ELETRÔNICO PARA AVALIAÇÃO COMPORTAMENTAL AUDITIVA INFANTIL",
+      "deposito": "2018-08-16",
+      "partes": "UNCISAL e UFPE",
+      "criterio": "Os dois IDs da Sucupira têm o mesmo título e quatro nomes em comum com o processo. O título no INPI omite a sigla SACAI.",
+      "revisar": [],
+      "eventos": [
+        [
+          2852,
+          "2025-09-02",
+          "8.7"
+        ],
+        [
+          2846,
+          "2025-07-22",
+          "8.6"
+        ],
+        [
+          2749,
+          "2023-09-12",
+          "8.7"
+        ],
+        [
+          2735,
+          "2023-06-06",
+          "8.6"
+        ],
+        [
+          2692,
+          "2022-08-09",
+          "8.7"
+        ],
+        [
+          2683,
+          "2022-06-07",
+          "8.6"
+        ],
+        [
+          2681,
+          "2022-05-24",
+          "4.3"
+        ],
+        [
+          2671,
+          "2022-03-15",
+          "11.1"
+        ],
+        [
+          2667,
+          "2022-02-15",
+          "8.7"
+        ],
+        [
+          2650,
+          "2021-10-19",
+          "8.6"
+        ],
+        [
+          2566,
+          "2020-03-10",
+          "3.1"
+        ],
+        [
+          2505,
+          "2019-01-08",
+          "2.1"
+        ],
+        [
+          2497,
+          "2018-11-13",
+          "2.5"
+        ],
+        [
+          2486,
+          "2018-08-28",
+          "2.10"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 10 2017 017801-3",
+      "ids": [
+        30941038
+      ],
+      "titulo": "ATAQUE CERTO - DISPOSITIVO DE TREINO PARA DIMINUIÇÃO DO TEMPO DE RESPOSTA E AUMENTO DA PRECISÃO NO ATAQUE DO VOLEIBOL",
+      "deposito": "2017-08-18",
+      "partes": "FEJAL",
+      "criterio": "Título e um nome coincidem.",
+      "revisar": [],
+      "eventos": [
+        [
+          2649,
+          "2021-10-13",
+          "8.11"
+        ],
+        [
+          2633,
+          "2021-06-22",
+          "8.6"
+        ],
+        [
+          2617,
+          "2021-03-02",
+          "4.3"
+        ],
+        [
+          2607,
+          "2020-12-22",
+          "11.1"
+        ],
+        [
+          2515,
+          "2019-03-19",
+          "3.1"
+        ],
+        [
+          2463,
+          "2018-03-20",
+          "2.1"
+        ],
+        [
+          2460,
+          "2018-02-27",
+          "2.5"
+        ],
+        [
+          2454,
+          "2018-01-16",
+          "2.5"
+        ],
+        [
+          2434,
+          "2017-08-29",
+          "2.10"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 10 2017 000839-8",
+      "ids": [
+        30941078
+      ],
+      "titulo": "DISPOSITIVO PARA AQUISIÇÃO DE ESTÍMULOS DE FALA EM POTENCIAIS EVOCADOS AUDITIVOS DE ESTADO ESTÁVEL",
+      "deposito": "2017-01-14",
+      "partes": "Pessoas físicas",
+      "criterio": "Título coincidente. Um nome da Sucupira aparece entre os depositantes.",
+      "revisar": [],
+      "eventos": [
+        [
+          2588,
+          "2020-08-11",
+          "11.1.1"
+        ],
+        [
+          2576,
+          "2020-05-19",
+          "11.1"
+        ],
+        [
+          2575,
+          "2020-05-12",
+          "8.7"
+        ],
+        [
+          2561,
+          "2020-02-04",
+          "8.6"
+        ],
+        [
+          2482,
+          "2018-07-31",
+          "3.1"
+        ],
+        [
+          2479,
+          "2018-07-10",
+          "25.2"
+        ],
+        [
+          2460,
+          "2018-02-27",
+          "25.3"
+        ],
+        [
+          2447,
+          "2017-11-28",
+          "2.1"
+        ],
+        [
+          2441,
+          "2017-10-17",
+          "2.5"
+        ],
+        [
+          2440,
+          "2017-10-10",
+          "15.7"
+        ],
+        [
+          2434,
+          "2017-08-29",
+          "2.5"
+        ],
+        [
+          2429,
+          "2017-07-25",
+          "2.5"
+        ],
+        [
+          2404,
+          "2017-01-31",
+          "2.10"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 20 2018 006260-9",
+      "ids": [
+        30941101
+      ],
+      "titulo": "INSTRUMENTO PARA AUXILIAR NO DIAGNÓSTICO DE DESORDEM TEMPOROMANDIBULAR E DOR OROFACIAL",
+      "deposito": "2018-03-28",
+      "partes": "UFAL",
+      "criterio": "Um nome coincide. O INPI usa “desordem” em vez de “disfunção”, sem a marca DigiFace. O depósito é do ano seguinte ao ano-base. Conferir o documento original.",
+      "revisar": [
+        30941101
+      ],
+      "eventos": [
+        [
+          2775,
+          "2024-03-12",
+          "9.2.4"
+        ],
+        [
+          2763,
+          "2023-12-19",
+          "9.2"
+        ],
+        [
+          2736,
+          "2023-06-13",
+          "7.1"
+        ],
+        [
+          2727,
+          "2023-04-11",
+          "8.7"
+        ],
+        [
+          2716,
+          "2023-01-24",
+          "8.6"
+        ],
+        [
+          2544,
+          "2019-10-08",
+          "3.1"
+        ],
+        [
+          2487,
+          "2018-09-04",
+          "2.1"
+        ],
+        [
+          2465,
+          "2018-04-03",
+          "2.10"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 20 2017 020186-0",
+      "ids": [
+        30941102
+      ],
+      "titulo": "INSTRUMENTO PARA REGISTRO DE FORÇA DE MORDIDA",
+      "deposito": "2017-09-21",
+      "partes": "UFAL",
+      "criterio": "Título e um nome coincidem.",
+      "revisar": [],
+      "eventos": [
+        [
+          2732,
+          "2023-05-16",
+          "9.2.4"
+        ],
+        [
+          2722,
+          "2023-03-07",
+          "9.2"
+        ],
+        [
+          2707,
+          "2022-11-22",
+          "7.1"
+        ],
+        [
+          2692,
+          "2022-08-09",
+          "8.7"
+        ],
+        [
+          2688,
+          "2022-07-12",
+          "8.6"
+        ],
+        [
+          2519,
+          "2019-04-16",
+          "3.1"
+        ],
+        [
+          2465,
+          "2018-04-03",
+          "2.1"
+        ],
+        [
+          2443,
+          "2017-10-31",
+          "2.10"
+        ]
+      ]
+    },
+    {
+      "numero": "BR 20 2017 000574-2",
+      "ids": [
+        30941109
+      ],
+      "titulo": "KIT DIDÁTICO DE FONES E MICROFONES PARA ENSINO DOS MECANISMOS DE LOCALIZAÇÃO SONORA E DA COMPREENSÃO DA FALA NO RUÍDO",
+      "deposito": "2017-01-11",
+      "partes": "Pessoas físicas",
+      "criterio": "Título coincidente. Um nome da Sucupira aparece entre os depositantes.",
+      "revisar": [],
+      "eventos": [
+        [
+          2582,
+          "2020-06-30",
+          "11.1.1"
+        ],
+        [
+          2561,
+          "2020-02-04",
+          "11.1"
+        ],
+        [
+          2482,
+          "2018-07-31",
+          "3.1"
+        ],
+        [
+          2469,
+          "2018-05-02",
+          "25.2"
+        ],
+        [
+          2452,
+          "2018-01-02",
+          "25.3"
+        ],
+        [
+          2408,
+          "2017-03-01",
+          "2.1"
+        ],
+        [
+          2403,
+          "2017-01-24",
+          "2.10"
+        ]
+      ]
+    }
+  ]
+}
