@@ -58,3 +58,24 @@ header :focus-visible,footer :focus-visible{outline-color:#70f1d6}
  footer .separator{display:none}
  footer a{display:flex;width:fit-content;font-size:14px}
 }
+@media(max-width:980px){nav a[href$="#versoes"]{grid-column:2/4}}
+.compare section,.compare article{margin:18px 0;background:#fff;border-radius:14px;padding:clamp(12px,3vw,26px);border:1px solid #dce5ef}
+.compare .line label{flex:1;min-width:min(220px,100%)}
+.compare h2{margin:16px 0 8px}
+.compare #chart button{display:grid;width:100%;grid-template-columns:85px 1fr 80px;gap:10px;align-items:center;text-align:left;border:0;margin:5px 0;background:#f1f6fa;color:#123e5b;font-size:16px}
+.compare #chart button[aria-pressed=true]{outline:2px solid #08736d;background:#e5f6f2}
+.compare #chart button:hover{background:#d8ecea}
+.compare #chart i{display:block;height:18px;border-radius:3px;background:#297298}
+.compare #chart button[aria-pressed=true] i{background:#08736d}
+.compare #chart b{text-align:right}
+.compare table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:right}
+.compare td,.compare th{padding:9px 6px;border-bottom:1px solid #dde7eb}
+.compare th:first-child{text-align:left}
+.compare thead{background:#143e5d;color:white}
+.compare td.sel{background:#e5f6f2;color:#075a56;font-weight:bold}
+#directory{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px}
+#directory article{padding:16px;margin:0;overflow-wrap:anywhere;background:#f7fafb}
+#directory h3{margin:0 0 6px;font-size:16px}
+#directory p{margin:5px 0}
+.compare #context{margin:14px 0 8px}
+@media(max-width:650px){.compare table{font-size:clamp(10px,3vw,14px)}.compare th,.compare td{padding:10px 2px}.compare #chart button{grid-template-columns:68px 1fr 64px;font-size:14px;gap:6px}.compare .line button{width:100%}}

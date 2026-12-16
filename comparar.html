@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UnciData | Comparação institucional</title><link rel="stylesheet" href="style.css?v=070"><script defer src="guia.js?v=070"></script><script defer src="comparar.js?v=070"></script></head>
+<body><header><nav><a class="logo" href="./#painel"><svg width="28" height="26" viewBox="0 0 28 26" aria-hidden="true"><path stroke="#56d9bc" stroke-width="6" d="M4 25V12M14 25V1M24 25V7"/></svg>Unci<span>Data</span></a><a href="projetos.html">Projetos</a><a href="nit.html">Painel do NIT</a><a aria-current="page" href="comparar.html">Comparar</a><a href="./#acervo">Acervo</a><a href="./#metodo">Fontes</a><a href="./#versoes">Versões e desenvolvimento</a><a class="help" href="como-usar.html">COMO USAR</a></nav></header>
+<main class="compare">
+<div class="kicker">ALAGOAS &nbsp; / &nbsp; PLATAFORMA SUCUPIRA</div>
+<h1>Comparação institucional</h1>
+<p>Compare a pós-graduação de quatro instituições de Alagoas. Escolha uma medida e selecione uma barra para conhecer os programas da instituição.</p>
+<article><div class="line"><label>Indicador<select id="metric"></select></label><button id="csv" disabled>Exportar comparação</button></div>
+<h2 id="subtitle"></h2><div id="chart"></div><p id="context" role="status">Consultando dados…</p>
+<small id="date"></small></article>
+<section id="series"><h2>Programas por ano de coleta</h2>
+<p>Cada célula mostra quantos programas foram vinculados à instituição naquele ano. O mesmo programa pode aparecer em várias instituições da rede.</p>
+<table><thead><tr><th scope="col">Ano</th><th scope="col">UNCISAL</th><th scope="col">UFAL</th><th scope="col">UNEAL</th><th scope="col">CESMAC</th></tr></thead><tbody id="timeline"></tbody></table></section>
+<section id="programas"><div class="kicker">CADASTRO DE PROGRAMAS EM FUNCIONAMENTO</div><h2 id="name"></h2>
+<div class="line"><label>Instituição<select id="inst"></select></label><label>Buscar programa<input id="term" type="search" placeholder="Nome, área ou código"></label><button id="programCsv" disabled>Exportar programas</button></div>
+<p id="result" role="status"></p><div id="directory"></div></section>
+<section id="metodo"><h2>Como interpretar os dados</h2>
+<p>O cadastro atual reúne programas em funcionamento segundo a <a href="https://apigw-proxy.capes.gov.br/observatorio/documentacao">API da CAPES</a>. Um programa com mestrado e doutorado conta uma vez. A sigla exibida no cadastro de um programa em rede pode ser a de outra instituição. O conceito é apresentado como recebido, sem converter letras em notas.</p>
+<p>A série de 2017 a 2024 usa os IDs de programa retornados pelo Observatório em cada ano-base. Os indicadores de produção e projetos usam o recorte de 2024. Trabalhos do Catálogo são apresentados separadamente. Os números absolutos refletem diferenças de porte e de cobertura. Não constituem um ranking de desempenho.</p>
+<p id="limits"></p><p id="sources"></p><a href="comparacao.json" download>Baixar os dados da comparação em JSON</a></section>
+</main><footer>Desenvolvimento por Aldemar Araujo Castro <span id="version"></span><br><a href="sobre.html">Sobre o Observatório</a><span class="separator"> · </span><a href="./#versoes">Histórico e plano de execução</a><span class="separator"> · </span><a href="https://github.com/aldemararaujo/uncidata">GitHub</a></footer></body></html>

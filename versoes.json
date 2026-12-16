@@ -83,8 +83,9 @@
       "etapa": 9,
       "versao": "0.7.0",
       "entrega": "Comparação institucional",
-      "executada": false,
-      "data": null
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Comparação entre UNCISAL, UFAL, UNEAL e CESMAC. Indicadores da pós-graduação, série de programas, diretório pesquisável e exportação em CSV."
     },
     {
       "etapa": 10,

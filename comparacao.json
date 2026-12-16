@@ -1,0 +1,816 @@
+{
+  "cadastro": "Quarta-feira, 16/12/2026",
+  "coletaHistorica": "Quarta-feira, 16/12/2026",
+  "instituicoes": {
+    "UNCISAL": {
+      "nome": "UNIVERSIDADE ESTADUAL DE CIÊNCIAS DA SAÚDE DE ALAGOAS",
+      "id": 5278,
+      "programas": [
+        {
+          "idPrograma": 207375,
+          "nome": "FONOAUDIOLOGIA",
+          "codigo": "24001015081P8",
+          "siglaIes": "UFPB-JOÃO PESSOA",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 210224,
+          "nome": "EDUCAÇÃO ESPECIAL",
+          "codigo": "26004011002P5",
+          "siglaIes": "UNCISAL",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
+          "programaEmRede": 1,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 207367,
+          "nome": "ENSINO EM SAÚDE E TECNOLOGIA",
+          "codigo": "26004011001P9",
+          "siglaIes": "UNCISAL",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 204530,
+          "nome": "Saúde da Família",
+          "codigo": "31010016027P9",
+          "siglaIes": "FIOCRUZ",
+          "grau": "Mestrado Profissional/Doutorado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 1,
+          "conceito": "5"
+        }
+      ],
+      "serie": {
+        "2017": 3,
+        "2018": 3,
+        "2019": 3,
+        "2020": 3,
+        "2021": 3,
+        "2022": 3,
+        "2023": 3,
+        "2024": 4
+      },
+      "ano2024": {
+        "projetos": 20,
+        "catalogo": 15,
+        "producao": 437
+      }
+    },
+    "UFAL": {
+      "nome": "UNIVERSIDADE FEDERAL DE ALAGOAS",
+      "id": 4353,
+      "programas": [
+        {
+          "idPrograma": 204471,
+          "nome": "Matemática em Rede Nacional",
+          "codigo": "31075010001P2",
+          "siglaIes": "SBM",
+          "grau": "Mestrado Profissional/Doutorado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 210835,
+          "nome": "COMUNICAÇÃO",
+          "codigo": "26001012178P7",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "programaEmRede": 0,
+          "conceito": "A"
+        },
+        {
+          "idPrograma": 203756,
+          "nome": "ECONOMIA",
+          "codigo": "26001012024P0",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 341,
+          "nome": "ENGENHARIA CIVIL",
+          "codigo": "26001012012P1",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "ENGENHARIAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 333,
+          "nome": "Linguística e Literatura",
+          "codigo": "26001012001P0",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "LINGÜÍSTICA, LETRAS E ARTES",
+          "programaEmRede": 0,
+          "conceito": "5"
+        },
+        {
+          "idPrograma": 347,
+          "nome": "DIREITO",
+          "codigo": "26001012018P0",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 202693,
+          "nome": "BIOTECNOLOGIA - Rede RENORBIO",
+          "codigo": "22003010017P5",
+          "siglaIes": "UFPB-JOÃO PESSOA",
+          "grau": "Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "6"
+        },
+        {
+          "idPrograma": 206473,
+          "nome": "ANTROPOLOGIA SOCIAL",
+          "codigo": "26001012082P0",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
+          "programaEmRede": 0,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 343,
+          "nome": "Arquitetura e Urbanismo",
+          "codigo": "26001012014P4",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 334,
+          "nome": "Física",
+          "codigo": "26001012002P6",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS EXATAS E DA TERRA",
+          "programaEmRede": 0,
+          "conceito": "6"
+        },
+        {
+          "idPrograma": 206611,
+          "nome": "PROEF - Educação Física em Rede Nacional",
+          "codigo": "33004137068P8",
+          "siglaIes": "UNESP-PRESIDENTE PRUDENTE",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 206533,
+          "nome": "Química em Rede Nacional",
+          "codigo": "31001017169P2",
+          "siglaIes": "UFRJ",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 205396,
+          "nome": "Ensino de Física  - PROFIS",
+          "codigo": "33283010001P5",
+          "siglaIes": "SBF",
+          "grau": "Mestrado Profissional/Doutorado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 339,
+          "nome": "AGRONOMIA (PRODUÇÃO VEGETAL)",
+          "codigo": "26001012010P9",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS AGRÁRIAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 204410,
+          "nome": "MATEMÁTICA ",
+          "codigo": "28001010081P2",
+          "siglaIes": "UFBA",
+          "grau": "Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS EXATAS E DA TERRA",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 204405,
+          "nome": "MATERIAIS",
+          "codigo": "26001012028P5",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 205816,
+          "nome": "Geografia",
+          "codigo": "26001012038P0",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 202537,
+          "nome": "ENGENHARIA QUÍMICA",
+          "codigo": "26001012022P7",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "ENGENHARIAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 202584,
+          "nome": "CIÊNCIAS DA SAÚDE",
+          "codigo": "26001012023P3",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 0,
+          "conceito": "5"
+        },
+        {
+          "idPrograma": 206558,
+          "nome": "PROFNIT - PROPRIEDADE INTELECTUAL E TRANSFERÊNCIA DE TECNOLOGIA PARA INOVAÇÃO",
+          "codigo": "31102000001P6",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 206038,
+          "nome": "ADMINISTRAÇÃO PÚBLICA EM REDE NACIONAL",
+          "codigo": "53045009001P3",
+          "siglaIes": "ANDIFES",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "programaEmRede": 1,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 205523,
+          "nome": "Multicêntrico em Bioquímica e Biologia Molecular",
+          "codigo": "33287015001P7",
+          "siglaIes": "SBBQ",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS BIOLÓGICAS",
+          "programaEmRede": 1,
+          "conceito": "5"
+        },
+        {
+          "idPrograma": 204481,
+          "nome": "Proteção de Plantas",
+          "codigo": "26001012029P1",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS AGRÁRIAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 204947,
+          "nome": "Informática",
+          "codigo": "26001012035P1",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS EXATAS E DA TERRA",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 337,
+          "nome": "METEOROLOGIA",
+          "codigo": "26001012005P5",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS EXATAS E DA TERRA",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 204712,
+          "nome": "Psicologia",
+          "codigo": "26001012032P2",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
+          "programaEmRede": 0,
+          "conceito": "5"
+        },
+        {
+          "idPrograma": 204046,
+          "nome": "Diversidade Biológica e Conservação nos Trópicos",
+          "codigo": "26001012025P6",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS BIOLÓGICAS",
+          "programaEmRede": 0,
+          "conceito": "7"
+        },
+        {
+          "idPrograma": 52304,
+          "nome": "NUTRIÇÃO",
+          "codigo": "26001012020P4",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 0,
+          "conceito": "5"
+        },
+        {
+          "idPrograma": 205045,
+          "nome": "CIÊNCIAS FARMACÊUTICAS",
+          "codigo": "26001012036P8",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 205242,
+          "nome": "LETRAS",
+          "codigo": "23001011069P5",
+          "siglaIes": "UFRN",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 204945,
+          "nome": "Agricultura e Ambiente",
+          "codigo": "26001012033P9",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS AGRÁRIAS",
+          "programaEmRede": 0,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 207829,
+          "nome": "FILOSOFIA",
+          "codigo": "26001012172P9",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 207793,
+          "nome": "CIÊNCIA DA INFORMAÇÃO",
+          "codigo": "26001012171P2",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 342,
+          "nome": "SOCIOLOGIA",
+          "codigo": "26001012013P8",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 209569,
+          "nome": "REDE NORDESTE DE ENSINO - RENOEN",
+          "codigo": "27001016180P4",
+          "siglaIes": "UFS",
+          "grau": "Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 210224,
+          "nome": "EDUCAÇÃO ESPECIAL",
+          "codigo": "26004011002P5",
+          "siglaIes": "UNCISAL",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
+          "programaEmRede": 1,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 345,
+          "nome": "SERVIÇO SOCIAL",
+          "codigo": "26001012016P7",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 204567,
+          "nome": "ENFERMAGEM",
+          "codigo": "26001012030P0",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 335,
+          "nome": "QUÍMICA E BIOTECNOLOGIA",
+          "codigo": "26001012003P2",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS EXATAS E DA TERRA",
+          "programaEmRede": 0,
+          "conceito": "5"
+        },
+        {
+          "idPrograma": 206620,
+          "nome": "Saúde da Família",
+          "codigo": "33303002001P9",
+          "siglaIes": "ABRASCO",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 340,
+          "nome": "EDUCAÇÃO",
+          "codigo": "26001012011P5",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 204359,
+          "nome": "Ensino de Ciências e Matemática",
+          "codigo": "26001012027P9",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 0,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 52185,
+          "nome": "RECURSOS HIDRICOS E SANEAMENTO",
+          "codigo": "26001012019P6",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "ENGENHARIAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 204946,
+          "nome": "História",
+          "codigo": "26001012034P5",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 209092,
+          "nome": "ENSINO E FORMAÇÃO DE PROFESSORES",
+          "codigo": "26001012174P1",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 210852,
+          "nome": "ODONTOLOGIA",
+          "codigo": "26001012179P3",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 0,
+          "conceito": "A"
+        },
+        {
+          "idPrograma": 207805,
+          "nome": "CIÊNCIAS MÉDICAS",
+          "codigo": "26001012173P5",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 205435,
+          "nome": "PROFARTES",
+          "codigo": "41002016026P1",
+          "siglaIes": "IFG",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 207231,
+          "nome": "PROFBIO ENSINO DE BIOLOGIA EM REDE NACIONAL",
+          "codigo": "32001010175P5",
+          "siglaIes": "UFMG",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "5"
+        },
+        {
+          "idPrograma": 344,
+          "nome": "MATEMÁTICA",
+          "codigo": "26001012015P0",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS EXATAS E DA TERRA",
+          "programaEmRede": 0,
+          "conceito": "5"
+        },
+        {
+          "idPrograma": 206673,
+          "nome": "CIÊNCIA ANIMAL",
+          "codigo": "26001012170P6",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS AGRÁRIAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 210635,
+          "nome": "CIÊNCIA POLÍTICA",
+          "codigo": "26001012177P0",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
+          "programaEmRede": 0,
+          "conceito": "A"
+        },
+        {
+          "idPrograma": 210469,
+          "nome": "CIÊNCIAS DO MOVIMENTO",
+          "codigo": "26001012175P8",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 1,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 210555,
+          "nome": "ENERGIAS RENOVÁVEIS",
+          "codigo": "26001012176P4",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "ENGENHARIAS",
+          "programaEmRede": 0,
+          "conceito": "3"
+        }
+      ],
+      "serie": {
+        "2017": 45,
+        "2018": 46,
+        "2019": 48,
+        "2020": 49,
+        "2021": 50,
+        "2022": 49,
+        "2023": 50,
+        "2024": 51
+      },
+      "ano2024": {
+        "projetos": 1769,
+        "catalogo": 598,
+        "producao": 6771
+      }
+    },
+    "UNEAL": {
+      "nome": "UNIVERSIDADE ESTADUAL DE ALAGOAS",
+      "id": 5275,
+      "programas": [
+        {
+          "idPrograma": 210831,
+          "nome": "PROCESSOS E TECNOLOGIAS EDUCACIONAIS",
+          "codigo": "12008010080P6",
+          "siglaIes": "UEA",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "A"
+        },
+        {
+          "idPrograma": 206757,
+          "nome": "DINÂMICAS TERRITORIAIS E CULTURA",
+          "codigo": "26005018001P5",
+          "siglaIes": "UNEAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 0,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 206596,
+          "nome": "GESTÃO E REGULAÇÃO DE RECURSOS HÍDRICOS - PROFÁGUA",
+          "codigo": "33004013069P2",
+          "siglaIes": "UNESP-ILHA SOLTEIRA",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 207981,
+          "nome": "EDUCAÇÃO INCLUSIVA",
+          "codigo": "33004129069P9",
+          "siglaIes": "UNESP-PRESIDENTE PRUDENTE",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "4"
+        }
+      ],
+      "serie": {
+        "2017": 2,
+        "2018": 2,
+        "2019": 2,
+        "2020": 2,
+        "2021": 3,
+        "2022": 3,
+        "2023": 3,
+        "2024": 3
+      },
+      "ano2024": {
+        "projetos": 14,
+        "catalogo": 8,
+        "producao": 131
+      }
+    },
+    "CESMAC": {
+      "nome": "CENTRO UNIVERSITÁRIO CESMAC",
+      "id": 4391,
+      "programas": [
+        {
+          "idPrograma": 205534,
+          "nome": "Biotecnologia em Saúde Humana e Animal",
+          "codigo": "22003010028P7",
+          "siglaIes": "UECE",
+          "grau": "Mestrado Profissional/Doutorado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 208928,
+          "nome": "DIREITO",
+          "codigo": "26006014003P4",
+          "siglaIes": "CESMAC",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "programaEmRede": 0,
+          "conceito": "3"
+        },
+        {
+          "idPrograma": 204997,
+          "nome": "PESQUISA EM SAÚDE",
+          "codigo": "26006014001P1",
+          "siglaIes": "CESMAC",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 206595,
+          "nome": "ANÁLISE DE SISTEMAS AMBIENTAIS",
+          "codigo": "26006014002P8",
+          "siglaIes": "CESMAC",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 0,
+          "conceito": "4"
+        }
+      ],
+      "serie": {
+        "2017": 3,
+        "2018": 3,
+        "2019": 3,
+        "2020": 3,
+        "2021": 4,
+        "2022": 4,
+        "2023": 4,
+        "2024": 4
+      },
+      "ano2024": {
+        "projetos": 67,
+        "catalogo": 55,
+        "producao": 1007
+      }
+    }
+  }
+}

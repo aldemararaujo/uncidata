@@ -3,7 +3,7 @@
 
 Observatório de Pesquisa, Pós-Graduação e Inovação da UNCISAL. Desenvolvimento por Aldemar Araujo Castro.
 
-A versão 0.6.0 reúne a produção declarada por programas vinculados à instituição 5278 na [API pública da CAPES](https://apigw-proxy.capes.gov.br/observatorio/documentacao). Coleta de quarta-feira, 16/12/2026. Período observado de 2017 a 2024. O conjunto inclui 1.766 produções do Observatório e 79 dissertações do Catálogo, sem sobreposição de ID. Não representa toda a pesquisa institucional. Patentes declaradas exigem verificação no INPI.
+A versão 0.7.0 reúne a produção declarada por programas vinculados à instituição 5278 na [API pública da CAPES](https://apigw-proxy.capes.gov.br/observatorio/documentacao). Coleta de quarta-feira, 16/12/2026. Período observado de 2017 a 2024. O conjunto inclui 1.766 produções do Observatório e 79 dissertações do Catálogo, sem sobreposição de ID. Não representa toda a pesquisa institucional. Patentes declaradas exigem verificação no INPI.
 
 Cada linha em dados.json segue a ordem ano, tipo, subtipo, título, programa, ID. O histórico e o plano estão em versoes.json. A coleta semanal é executada pelo GitHub Actions. Os filtros são aplicados localmente e aparecem na URL. Evite inserir dados pessoais na busca.
 
@@ -21,3 +21,8 @@ O [Painel do NIT](https://aldemararaujo.github.io/uncidata/nit.html) aplica cinc
 
 ## Atualização da Sucupira
 O fluxo em .github/workflows/sucupira.yml aceita acionamento manual e roda às segundas-feiras, às 09h17 UTC, 06h17 em Maceió. O script atualizar.py usa Python 3, curl e o fuso America/Maceio. A rotina valida a instituição, IDs, coletas anuais, projetos e vínculos. Dados brutos de autoria não são gravados. A publicação é interrompida caso uma consulta falhe ou haja perda de IDs, anos ou vínculos. Verifique as execuções em GitHub Actions antes de aceitar exclusões reais da fonte. O registro de coletas validadas fica em versoes.json. Não são necessárias chaves da CAPES.
+
+## Comparação institucional
+[Comparar](https://aldemararaujo.github.io/uncidata/comparar.html) oferece nove indicadores e os códigos dos programas por instituição. A rotina semanal consulta online/ies e online/ppg com id-ies, preservando o cadastro anterior se houver falha. A série 2017 a 2024 e os volumes de 2024 são recortes fixos em comparacao.json.
+
+Para a série, foram contados IDs de observatorio/ppg por instituição e ano-base. Para os volumes foram usados observatorio/producao, catalogo/producao e observatorio/projeto_pesquisa com os mesmos filtros de instituição e ano. Na UFAL, foram localizadas as últimas páginas não vazias de tamanho 1, com numeração iniciada em zero. Para confirmar os resultados de 6.771, 598 e 1.769 registros, as páginas de tamanho 5 de índices 1354, 119 e 353 retornaram 1, 3 e 4 itens respectivamente. São estimativas de linhas sem deduplicação integral. Não somar programas em rede como se fossem exclusivos.
