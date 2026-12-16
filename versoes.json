@@ -85,7 +85,15 @@
       "entrega": "Comparação institucional",
       "executada": true,
       "data": "Quarta-feira, 16/12/2026",
-      "detalhes": "Comparação entre UNCISAL, UFAL, UNEAL e CESMAC. Indicadores da pós-graduação, série de programas, diretório pesquisável e exportação em CSV."
+      "detalhes": "Comparação entre UNCISAL, UFAL, UNEAL e CESMAC. Indicadores da pós-graduação, série de programas, diretório pesquisável e exportação em CSV.",
+      "revisoes": [
+        {
+          "versao": "0.7.1",
+          "data": "Quarta-feira, 16/12/2026",
+          "entrega": "Crédito ao uso de inteligência artificial",
+          "detalhes": "O rodapé da página inicial identifica o Codex, da OpenAI, e o modelo GPT-6."
+        }
+      ]
     },
     {
       "etapa": 10,
