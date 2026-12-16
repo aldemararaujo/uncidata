@@ -11,15 +11,16 @@ const source=(x,n)=>'https://revistas.inpi.gov.br/'+(x.kind==='30'?'pdf/Desenhos
 let base,view,capes
 function card(x){
  const a=make('article',''),e=x.eventos[0]
- a.append(make('small',modes[x.kind]+' · Depósito em '+fmt(x.deposito)),make('h2',x.numero),make('h3',x.titulo||capes.get(x.ids[0])+' (título da Sucupira)'))
+ a.append(make('small',modes[x.kind]+' · Depósito em '+fmt(x.deposito)),make('h2',(x.revisar.length===x.ids.length?'Candidato · ':'')+x.numero),make('h3',x.titulo||capes.get(x.ids[0])+' (título da Sucupira)'))
  a.append(make('p',(x.kind==='51'?'Titular no cadastro de software · ':'Depositante no cadastro do INPI · ')+x.partes))
  const last=make('div','','event')
  last.append(make('b',eventName(x,e)),make('small','Último despacho disponível · '+fmt(e[1])+' · Código '+e[2]),link(source(x,e[0]),'RPI '+e[0]+(x.kind==='30'?' (PDF)':' (ZIP)')))
  if(x.numero==='BR 20 2021 022108-4'&&e[0]===2918)last.append(make('br',''),link('https://revistas.inpi.gov.br/pdf/Patentes2918.pdf#page=647','Publicação da concessão (PDF)'))
+ if(x.pagina)last.append(make('br',''),link('https://revistas.inpi.gov.br/pdf/'+x.pagina,'Abrir a página do despacho analisado (PDF)'))
  a.append(last,make('p',x.criterio))
  for(const id of x.ids){
   const p=make('p','',x.revisar.includes(id)?'flag':'')
-  p.append(link('nit.html?categoria=patentes&q='+id,'Sucupira · ID '+id),make('small',x.revisar.includes(id)?'Vínculo em revisão':'Correspondência documentada'),make('small',capes.get(id)||'Confira a origem na CAPES'));a.append(p)
+  p.append(link('nit.html?categoria=patentes&q='+id,'Sucupira · ID '+id),make('small',x.revisar.includes(id)?'Vínculo em revisão':id===35472978?'Associação por evidências convergentes':'Correspondência documentada'),make('small',capes.get(id)||'Confira a origem na CAPES'));a.append(p)
  }
  const box=make('details',''),ul=make('ul','')
  box.append(make('summary','Histórico de despachos ('+x.eventos.length+')'))

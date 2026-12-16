@@ -65,16 +65,13 @@
     {
       "numero": "BR 30 2021 005449-3",
       "ids": [
-        35472978,
-        35472979
+        35472978
       ],
       "titulo": "CONFIGURAÇÃO APLICADA A/EM SONDA",
       "deposito": "2021-11-04",
       "partes": "UFAL e UNCISAL",
-      "criterio": "As duas grafias da Sucupira têm três nomes em comum com o desenho. A associação do título abreviado permanece em revisão.",
-      "revisar": [
-        35472978
-      ],
+      "criterio": "Associação por evidências convergentes. Na ficha CAPES 40021980 da UNCISAL, o código BR 30202100544-3 está incompleto. O prefixo, o dígito final, a data e a equipe de quatro autores distinguem este desenho do outro. Três nomes coincidem e o quarto tem um sobrenome adicional no INPI.",
+      "revisar": [],
       "eventos": [
         [
           2669,
@@ -96,7 +93,32 @@
           "2021-11-16",
           "31"
         ]
-      ]
+      ],
+      "pagina": "Desenhos_Industriais2669.pdf#page=96"
+    },
+    {
+      "numero": "BR 30 2021 005454-0",
+      "ids": [
+        35472979
+      ],
+      "titulo": "CONFIGURAÇÃO APLICADA A/EM SONDA",
+      "deposito": "2021-11-04",
+      "partes": "UFAL",
+      "criterio": "Número completo na ficha CAPES 40021983 da UNCISAL. A data e a equipe de cinco autores distinguem este desenho da outra sonda. A publicação do registro identifica apenas a UFAL no campo 73.",
+      "revisar": [],
+      "eventos": [
+        [
+          2656,
+          "2021-11-30",
+          "39"
+        ],
+        [
+          2654,
+          "2021-11-16",
+          "31"
+        ]
+      ],
+      "pagina": "Desenhos_Industriais2656.pdf#page=106"
     },
     {
       "numero": "BR 10 2021 005162-0",
@@ -496,7 +518,7 @@
       "titulo": "INSTRUMENTO PARA AUXILIAR NO DIAGNÓSTICO DE DESORDEM TEMPOROMANDIBULAR E DOR OROFACIAL",
       "deposito": "2018-03-28",
       "partes": "UFAL",
-      "criterio": "Um nome coincide. O INPI usa “desordem” em vez de “disfunção”, sem a marca DigiFace. O depósito é do ano seguinte ao ano-base. Conferir o documento original.",
+      "criterio": "DigiFace, associação não confirmada. A ficha da UNCISAL de 2017 não informa o número. As fichas da UFAL e do CESMAC citam datas diferentes em 2017. Há semelhança de título, finalidade e um autor em comum com o pedido da UFAL de 2018. Falta um protocolo ou documento que vincule o nome ao número. O despacho diz respeito apenas ao pedido candidato.",
       "revisar": [
         30941101
       ],
@@ -541,7 +563,8 @@
           "2018-04-03",
           "2.10"
         ]
-      ]
+      ],
+      "pagina": "Patentes2775.pdf#page=473"
     },
     {
       "numero": "BR 20 2017 020186-0",
