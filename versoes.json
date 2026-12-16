@@ -1,0 +1,94 @@
+{
+  "coleta": "Quarta-feira, 16/12/2026",
+  "plano": [
+    {
+      "etapa": 1,
+      "versao": "0.1.0",
+      "entrega": "Testes dos dez recursos",
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Testes dos dez recursos públicos da Sucupira."
+    },
+    {
+      "etapa": 2,
+      "versao": "0.1.1",
+      "entrega": "Identificação da UNCISAL",
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Confirmação do identificador 5278 em duas consultas."
+    },
+    {
+      "etapa": 3,
+      "versao": "0.1.2",
+      "entrega": "Campos e filtros da API",
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Inventário das facetas e conferência dos códigos de patente."
+    },
+    {
+      "etapa": 4,
+      "versao": "0.2.0",
+      "entrega": "Extração histórica e banco SQLite",
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Conferência dos IDs anuais, separação do Catálogo e validação do SQLite."
+    },
+    {
+      "etapa": 5,
+      "versao": "0.3.0",
+      "entrega": "Painel público responsivo",
+      "executada": true,
+      "data": "Quarta-feira, 16/12/2026",
+      "detalhes": "Painel com filtros, gráficos, busca, CSV e histórico de execução. Hospedagem pelo GitHub Pages."
+    },
+    {
+      "etapa": 6,
+      "versao": "0.4.0",
+      "entrega": "Exploração de produções e projetos",
+      "executada": false,
+      "data": null
+    },
+    {
+      "etapa": 7,
+      "versao": "0.5.0",
+      "entrega": "Inteligência tecnológica do NIT",
+      "executada": false,
+      "data": null
+    },
+    {
+      "etapa": 8,
+      "versao": "0.6.0",
+      "entrega": "Atualização automática",
+      "executada": false,
+      "data": null
+    },
+    {
+      "etapa": 9,
+      "versao": "0.7.0",
+      "entrega": "Comparação institucional",
+      "executada": false,
+      "data": null
+    },
+    {
+      "etapa": 10,
+      "versao": "0.8.0",
+      "entrega": "Integração com o INPI",
+      "executada": false,
+      "data": null
+    },
+    {
+      "etapa": 11,
+      "versao": "0.9.0",
+      "entrega": "Validação e acessibilidade",
+      "executada": false,
+      "data": null
+    },
+    {
+      "etapa": 12,
+      "versao": "1.0.0",
+      "entrega": "Lançamento estável",
+      "executada": false,
+      "data": null
+    }
+  ]
+}
