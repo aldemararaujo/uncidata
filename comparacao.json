@@ -1,5 +1,5 @@
 {
-  "cadastro": "Quarta-feira, 16/12/2026",
+  "cadastro": "Segunda-feira, 21/12/2026",
   "coletaHistorica": "Quarta-feira, 16/12/2026",
   "instituicoes": {
     "UNCISAL": {
@@ -83,26 +83,15 @@
           "conceito": "4"
         },
         {
-          "idPrograma": 210835,
-          "nome": "COMUNICAÇÃO",
-          "codigo": "26001012178P7",
+          "idPrograma": 210852,
+          "nome": "ODONTOLOGIA",
+          "codigo": "26001012179P3",
           "siglaIes": "UFAL",
           "grau": "Mestrado",
           "modalidade": "ACADÊMICO",
-          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
           "programaEmRede": 0,
           "conceito": "A"
-        },
-        {
-          "idPrograma": 203756,
-          "nome": "ECONOMIA",
-          "codigo": "26001012024P0",
-          "siglaIes": "UFAL",
-          "grau": "Mestrado",
-          "modalidade": "ACADÊMICO",
-          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
-          "programaEmRede": 0,
-          "conceito": "4"
         },
         {
           "idPrograma": 341,
@@ -112,6 +101,17 @@
           "grau": "Mestrado/Doutorado",
           "modalidade": "ACADÊMICO",
           "nomeGrandeAreaConhecimento": "ENGENHARIAS",
+          "programaEmRede": 0,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 203756,
+          "nome": "ECONOMIA",
+          "codigo": "26001012024P0",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
           "programaEmRede": 0,
           "conceito": "4"
         },
@@ -215,17 +215,6 @@
           "conceito": "4"
         },
         {
-          "idPrograma": 339,
-          "nome": "AGRONOMIA (PRODUÇÃO VEGETAL)",
-          "codigo": "26001012010P9",
-          "siglaIes": "UFAL",
-          "grau": "Mestrado/Doutorado",
-          "modalidade": "ACADÊMICO",
-          "nomeGrandeAreaConhecimento": "CIÊNCIAS AGRÁRIAS",
-          "programaEmRede": 0,
-          "conceito": "4"
-        },
-        {
           "idPrograma": 204410,
           "nome": "MATEMÁTICA ",
           "codigo": "28001010081P2",
@@ -234,6 +223,17 @@
           "modalidade": "ACADÊMICO",
           "nomeGrandeAreaConhecimento": "CIÊNCIAS EXATAS E DA TERRA",
           "programaEmRede": 1,
+          "conceito": "4"
+        },
+        {
+          "idPrograma": 339,
+          "nome": "AGRONOMIA (PRODUÇÃO VEGETAL)",
+          "codigo": "26001012010P9",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado/Doutorado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS AGRÁRIAS",
+          "programaEmRede": 0,
           "conceito": "4"
         },
         {
@@ -356,6 +356,17 @@
           "nomeGrandeAreaConhecimento": "CIÊNCIAS HUMANAS",
           "programaEmRede": 0,
           "conceito": "5"
+        },
+        {
+          "idPrograma": 210835,
+          "nome": "COMUNICAÇÃO",
+          "codigo": "26001012178P7",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "programaEmRede": 0,
+          "conceito": "A"
         },
         {
           "idPrograma": 204046,
@@ -523,17 +534,6 @@
           "conceito": "4"
         },
         {
-          "idPrograma": 204359,
-          "nome": "Ensino de Ciências e Matemática",
-          "codigo": "26001012027P9",
-          "siglaIes": "UFAL",
-          "grau": "Mestrado Profissional",
-          "modalidade": "PROFISSIONAL",
-          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
-          "programaEmRede": 0,
-          "conceito": "3"
-        },
-        {
           "idPrograma": 52185,
           "nome": "RECURSOS HIDRICOS E SANEAMENTO",
           "codigo": "26001012019P6",
@@ -556,6 +556,17 @@
           "conceito": "4"
         },
         {
+          "idPrograma": 204359,
+          "nome": "Ensino de Ciências e Matemática",
+          "codigo": "26001012027P9",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado Profissional",
+          "modalidade": "PROFISSIONAL",
+          "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
+          "programaEmRede": 0,
+          "conceito": "3"
+        },
+        {
           "idPrograma": 209092,
           "nome": "ENSINO E FORMAÇÃO DE PROFESSORES",
           "codigo": "26001012174P1",
@@ -565,17 +576,6 @@
           "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
           "programaEmRede": 0,
           "conceito": "4"
-        },
-        {
-          "idPrograma": 210852,
-          "nome": "ODONTOLOGIA",
-          "codigo": "26001012179P3",
-          "siglaIes": "UFAL",
-          "grau": "Mestrado",
-          "modalidade": "ACADÊMICO",
-          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
-          "programaEmRede": 0,
-          "conceito": "A"
         },
         {
           "idPrograma": 207805,

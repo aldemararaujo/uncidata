@@ -1,5 +1,5 @@
 {
-  "coleta": "Quarta-feira, 16/12/2026",
+  "coleta": "Segunda-feira, 21/12/2026",
   "plano": [
     {
       "etapa": 1,
@@ -129,6 +129,18 @@
     }
   ],
   "coletas": [
+    {
+      "data": "Segunda-feira, 21/12/2026",
+      "hora": "15:54",
+      "execucao": "50874376113",
+      "total": 1845,
+      "projetos": 20,
+      "novos": [],
+      "alterados": 0,
+      "novosProjetos": [],
+      "projetosAlterados": 0,
+      "vinculos": 1026
+    },
     {
       "data": "Quarta-feira, 16/12/2026",
       "hora": "17:42",
