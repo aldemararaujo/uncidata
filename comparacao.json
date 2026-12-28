@@ -1,5 +1,5 @@
 {
-  "cadastro": "Segunda-feira, 21/12/2026",
+  "cadastro": "Segunda-feira, 28/12/2026",
   "coletaHistorica": "Quarta-feira, 16/12/2026",
   "instituicoes": {
     "UNCISAL": {
@@ -81,17 +81,6 @@
           "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
           "programaEmRede": 1,
           "conceito": "4"
-        },
-        {
-          "idPrograma": 210852,
-          "nome": "ODONTOLOGIA",
-          "codigo": "26001012179P3",
-          "siglaIes": "UFAL",
-          "grau": "Mestrado",
-          "modalidade": "ACADÊMICO",
-          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
-          "programaEmRede": 0,
-          "conceito": "A"
         },
         {
           "idPrograma": 341,
@@ -358,13 +347,13 @@
           "conceito": "5"
         },
         {
-          "idPrograma": 210835,
-          "nome": "COMUNICAÇÃO",
-          "codigo": "26001012178P7",
+          "idPrograma": 210852,
+          "nome": "ODONTOLOGIA",
+          "codigo": "26001012179P3",
           "siglaIes": "UFAL",
           "grau": "Mestrado",
           "modalidade": "ACADÊMICO",
-          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS DA SAÚDE",
           "programaEmRede": 0,
           "conceito": "A"
         },
@@ -576,6 +565,17 @@
           "nomeGrandeAreaConhecimento": "MULTIDISCIPLINAR",
           "programaEmRede": 0,
           "conceito": "4"
+        },
+        {
+          "idPrograma": 210835,
+          "nome": "COMUNICAÇÃO",
+          "codigo": "26001012178P7",
+          "siglaIes": "UFAL",
+          "grau": "Mestrado",
+          "modalidade": "ACADÊMICO",
+          "nomeGrandeAreaConhecimento": "CIÊNCIAS SOCIAIS APLICADAS",
+          "programaEmRede": 0,
+          "conceito": "A"
         },
         {
           "idPrograma": 207805,
